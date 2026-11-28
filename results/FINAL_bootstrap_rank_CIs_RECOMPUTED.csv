@@ -1,0 +1,8 @@
+"Simulator","OverallScore","MedianRank","LowerRank","UpperRank","NValidBoot"
+"seqgendiff",0.351333333297011,1,1,2,2000
+"SimSeq",0.356111111071454,2,1,2,1358
+"SPsimSeq",0.512222222145796,3,2,4,2000
+"compcodeR",0.562333333272589,4,2,7,2000
+"powsimR",0.6316666666085,5,3,7,1976
+"Splatter",0.663333333259333,5,3,7,2000
+"SimBU",0.733333333207111,7,5,7,2000

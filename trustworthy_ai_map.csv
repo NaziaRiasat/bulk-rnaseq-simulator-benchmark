@@ -1,0 +1,5 @@
+"Dimension","Mapped_to","Evidence"
+"Reliability","Category D1 (per-category reproducibility CV across re-simulations)","mean D1 CV = 0.299"
+"Transparency","Full open scoring pipeline + documented protocols","code released"
+"Reproducibility","Deterministic seeds; D1 reported per simulator","stage 11 seeds fixed"
+"Risk mitigation","Category E downstream failures (DE recovery)","weakest DE recovery: SimBU (lowest mean F1)"

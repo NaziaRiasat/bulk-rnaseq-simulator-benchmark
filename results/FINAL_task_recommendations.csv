@@ -1,0 +1,6 @@
+"Task","Recommended"
+"Marginal fidelity (A)","seqgendiff"
+"Dependence (B)","seqgendiff"
+"Network topology (C)","SimSeq"
+"DE recovery (E)","seqgendiff"
+"Stability (D)","seqgendiff"

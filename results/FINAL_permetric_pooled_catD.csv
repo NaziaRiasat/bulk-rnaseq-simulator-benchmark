@@ -1,0 +1,6 @@
+"Metric","compcodeR","powsimR","seqgendiff","SimBU","SimSeq","Splatter","SPsimSeq"
+"D1: ISE CV",0,0,0,0,1e-04,1e-04,0
+"D1: ISE mean",115.3052,44.5827,6.3621,143.9919,4.7464,50.5276,58.804
+"D1: ISE SD",0,0,0,0,0,2e-04,0
+"D2: KS mean",0.2735,0.3145,0.036,0.443,0.0722,0.3075,0.2714
+"D2: KS SD",0,0,0,0,1e-04,0,0

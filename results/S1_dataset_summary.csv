@@ -1,0 +1,6 @@
+"Dataset","Source","Genes_used","Samples","Group_balance","Median_libsize","Zero_fraction"
+"TEP","data/ref_mat_TEP_2group.rds",3000,100,"control=50, cancer=50",61491,0.244
+"NSCLC","data/ref_mat_NSCLC.rds",3000,25,"CRT-=13, CRT+=12",622915,0.039
+"BRCA","data/ref_mat_BRCA.rds",3000,200,"normal=100, tumor=100",77643963,0.321
+"AD","data/ref_mat_AD_balanced.rds",3000,150,"Ctrl=70, AD=80",1298886,0.392
+"LUAD","data/ref_LUAD.rds",3000,100,"normal=50, tumor=50",1857440,0.137

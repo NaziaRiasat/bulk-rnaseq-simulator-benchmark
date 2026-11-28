@@ -1,0 +1,120 @@
+"Dataset","n","Category","Task","Perf_rank","Simulator","Performance","recovery"
+"TEP",100,"A","Marginal fidelity",1,"seqgendiff",0,1
+"TEP",100,"A","Marginal fidelity",2,"powsimR",0.267,1
+"TEP",100,"A","Marginal fidelity",3,"SPsimSeq",0.267,1
+"TEP",100,"A","Marginal fidelity",4,"SimSeq",0.533,1
+"TEP",100,"A","Marginal fidelity",5,"Splatter",0.6,1
+"TEP",100,"A","Marginal fidelity",6,"compcodeR",0.833,1
+"TEP",100,"A","Marginal fidelity",7,"SimBU",1,1
+"TEP",100,"B","Dependence",1,"seqgendiff",0.25,1
+"TEP",100,"B","Dependence",2,"Splatter",0.35,1
+"TEP",100,"B","Dependence",3,"powsimR",0.4,1
+"TEP",100,"B","Dependence",4,"compcodeR",0.55,1
+"TEP",100,"B","Dependence",5,"SPsimSeq",0.6,1
+"TEP",100,"B","Dependence",6,"SimBU",0.85,1
+"TEP",100,"C","Network topology",1,"seqgendiff",0,1
+"TEP",100,"C","Network topology",2,"powsimR",0.417,0.33
+"TEP",100,"C","Network topology",3,"Splatter",0.417,0.33
+"TEP",100,"C","Network topology",4,"SPsimSeq",0.528,1
+"TEP",100,"C","Network topology",5,"SimSeq",0.556,1
+"TEP",100,"C","Network topology",6,"compcodeR",0.722,1
+"TEP",100,"C","Network topology",7,"SimBU",0.75,1
+"TEP",100,"E","DE recovery",1,"compcodeR",0,1
+"TEP",100,"E","DE recovery",2,"SPsimSeq",0.2,1
+"TEP",100,"E","DE recovery",3,"seqgendiff",0.4,1
+"TEP",100,"E","DE recovery",4,"powsimR",0.8,1
+"TEP",100,"E","DE recovery",5,"SimBU",0.8,1
+"TEP",100,"E","DE recovery",6,"Splatter",0.8,1
+"NSCLC",25,"A","Marginal fidelity",1,"seqgendiff",0.1,1
+"NSCLC",25,"A","Marginal fidelity",2,"SimSeq",0.2,1
+"NSCLC",25,"A","Marginal fidelity",3,"powsimR",0.333,1
+"NSCLC",25,"A","Marginal fidelity",4,"SPsimSeq",0.6,1
+"NSCLC",25,"A","Marginal fidelity",5,"Splatter",0.667,1
+"NSCLC",25,"A","Marginal fidelity",6,"compcodeR",0.733,1
+"NSCLC",25,"A","Marginal fidelity",7,"SimBU",0.867,1
+"NSCLC",25,"B","Dependence",1,"seqgendiff",0.35,1
+"NSCLC",25,"B","Dependence",2,"Splatter",0.35,1
+"NSCLC",25,"B","Dependence",3,"powsimR",0.4,1
+"NSCLC",25,"B","Dependence",4,"SimBU",0.55,1
+"NSCLC",25,"B","Dependence",5,"compcodeR",0.6,1
+"NSCLC",25,"B","Dependence",6,"SPsimSeq",0.75,1
+"NSCLC",25,"C","Network topology",1,"SimSeq",0,1
+"NSCLC",25,"C","Network topology",2,"SPsimSeq",0.289,1
+"NSCLC",25,"C","Network topology",3,"Splatter",0.478,1
+"NSCLC",25,"C","Network topology",4,"seqgendiff",0.6,1
+"NSCLC",25,"C","Network topology",5,"SimBU",0.633,1
+"NSCLC",25,"C","Network topology",6,"compcodeR",0.778,1
+"NSCLC",25,"C","Network topology",7,"powsimR",0.833,0.67
+"NSCLC",25,"E","DE recovery",1,"compcodeR",0,1
+"NSCLC",25,"E","DE recovery",2,"seqgendiff",0.167,1
+"NSCLC",25,"E","DE recovery",3,"SPsimSeq",0.333,1
+"NSCLC",25,"E","DE recovery",4,"SimSeq",0.5,1
+"NSCLC",25,"E","DE recovery",5,"powsimR",0.833,1
+"NSCLC",25,"E","DE recovery",6,"SimBU",0.833,1
+"NSCLC",25,"E","DE recovery",7,"Splatter",0.833,1
+"BRCA",200,"A","Marginal fidelity",1,"seqgendiff",0,1
+"BRCA",200,"A","Marginal fidelity",2,"Splatter",0.32,1
+"BRCA",200,"A","Marginal fidelity",3,"SimSeq",0.4,1
+"BRCA",200,"A","Marginal fidelity",4,"compcodeR",0.64,1
+"BRCA",200,"A","Marginal fidelity",5,"SPsimSeq",0.72,1
+"BRCA",200,"A","Marginal fidelity",6,"SimBU",0.92,1
+"BRCA",200,"B","Dependence",1,"seqgendiff",0.25,1
+"BRCA",200,"B","Dependence",2,"Splatter",0.312,1
+"BRCA",200,"B","Dependence",3,"SPsimSeq",0.438,1
+"BRCA",200,"B","Dependence",4,"compcodeR",0.562,1
+"BRCA",200,"B","Dependence",5,"SimBU",0.938,1
+"BRCA",200,"C","Network topology",1,"seqgendiff",0,1
+"BRCA",200,"C","Network topology",2,"SPsimSeq",0.394,1
+"BRCA",200,"C","Network topology",3,"Splatter",0.4,0.33
+"BRCA",200,"C","Network topology",4,"compcodeR",0.6,0.67
+"BRCA",200,"C","Network topology",5,"SimBU",0.656,1
+"BRCA",200,"C","Network topology",6,"SimSeq",0.917,1
+"BRCA",200,"E","DE recovery",1,"SPsimSeq",0.125,1
+"BRCA",200,"E","DE recovery",2,"compcodeR",0.25,1
+"BRCA",200,"E","DE recovery",3,"seqgendiff",0.375,1
+"BRCA",200,"E","DE recovery",4,"SimBU",0.875,1
+"BRCA",200,"E","DE recovery",5,"Splatter",0.875,1
+"AD",150,"A","Marginal fidelity",1,"seqgendiff",0,1
+"AD",150,"A","Marginal fidelity",2,"SimSeq",0.24,1
+"AD",150,"A","Marginal fidelity",3,"SPsimSeq",0.44,1
+"AD",150,"A","Marginal fidelity",4,"Splatter",0.64,1
+"AD",150,"A","Marginal fidelity",5,"compcodeR",0.68,1
+"AD",150,"A","Marginal fidelity",6,"SimBU",1,1
+"AD",150,"B","Dependence",1,"Splatter",0.125,1
+"AD",150,"B","Dependence",2,"seqgendiff",0.25,1
+"AD",150,"B","Dependence",3,"SPsimSeq",0.562,1
+"AD",150,"B","Dependence",4,"compcodeR",0.625,1
+"AD",150,"B","Dependence",5,"SimBU",0.938,1
+"AD",150,"C","Network topology",1,"seqgendiff",0,1
+"AD",150,"C","Network topology",2,"SimSeq",0.356,1
+"AD",150,"C","Network topology",3,"SPsimSeq",0.622,1
+"AD",150,"C","Network topology",4,"compcodeR",0.7,0.33
+"AD",150,"C","Network topology",5,"Splatter",0.7,0.33
+"AD",150,"C","Network topology",6,"SimBU",0.889,1
+"AD",150,"E","DE recovery",1,"compcodeR",0,1
+"AD",150,"E","DE recovery",2,"SPsimSeq",0.25,1
+"AD",150,"E","DE recovery",3,"seqgendiff",0.5,1
+"AD",150,"E","DE recovery",4,"Splatter",0.75,1
+"AD",150,"E","DE recovery",5,"SimBU",1,1
+"LUAD",100,"A","Marginal fidelity",1,"seqgendiff",0,1
+"LUAD",100,"A","Marginal fidelity",2,"SimSeq",0.28,1
+"LUAD",100,"A","Marginal fidelity",3,"SPsimSeq",0.44,1
+"LUAD",100,"A","Marginal fidelity",4,"Splatter",0.56,1
+"LUAD",100,"A","Marginal fidelity",5,"compcodeR",0.72,1
+"LUAD",100,"A","Marginal fidelity",6,"SimBU",1,1
+"LUAD",100,"B","Dependence",1,"seqgendiff",0.312,1
+"LUAD",100,"B","Dependence",2,"compcodeR",0.375,1
+"LUAD",100,"B","Dependence",3,"Splatter",0.375,1
+"LUAD",100,"B","Dependence",4,"SPsimSeq",0.5,1
+"LUAD",100,"B","Dependence",5,"SimBU",0.938,1
+"LUAD",100,"C","Network topology",1,"seqgendiff",0,1
+"LUAD",100,"C","Network topology",2,"SimSeq",0.317,1
+"LUAD",100,"C","Network topology",3,"SPsimSeq",0.55,1
+"LUAD",100,"C","Network topology",4,"SimBU",0.667,1
+"LUAD",100,"C","Network topology",5,"Splatter",0.8,0.33
+"LUAD",100,"C","Network topology",6,"compcodeR",0.867,1
+"LUAD",100,"E","DE recovery",1,"SPsimSeq",0,1
+"LUAD",100,"E","DE recovery",2,"seqgendiff",0.375,1
+"LUAD",100,"E","DE recovery",3,"SimBU",0.5,1
+"LUAD",100,"E","DE recovery",4,"compcodeR",0.625,1
+"LUAD",100,"E","DE recovery",5,"Splatter",1,1

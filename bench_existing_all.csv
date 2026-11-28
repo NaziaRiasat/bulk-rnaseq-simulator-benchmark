@@ -1,0 +1,1191 @@
+"Category","Dataset","Simulator","Metric","Value","Lower_better","Runtime"
+"A","TEP","compcodeR","A1: MV ISE",8.07452970349111,TRUE,19.6
+"A","TEP","compcodeR","A2: logCPM KS",0.256333333333333,TRUE,19.6
+"A","TEP","compcodeR","A3: LibSize KS",0.51,TRUE,19.6
+"A","TEP","compcodeR","A4: Zeros/gene KS",0.789666666666667,TRUE,19.6
+"A","TEP","compcodeR","A5: Zeros/sample KS",0.88,TRUE,19.6
+"A","TEP","compcodeR","A6: BCV KS",0.860333333333333,TRUE,19.6
+"B","TEP","compcodeR","B1: GG Frobenius",747.930967393846,TRUE,19.6
+"B","TEP","compcodeR","B2: SS Frobenius",29.3507809651293,TRUE,19.6
+"B","TEP","compcodeR","B3: RV coefficient",0.989450318782649,FALSE,19.6
+"B","TEP","compcodeR","B4: Procrustes M2",1.15436879764428,TRUE,19.6
+"B","TEP","compcodeR","B5: PVE correlation",0.972864758205366,FALSE,19.6
+"C","TEP","compcodeR","C1: Density (real)",0.000128256513026052,NA,19.6
+"C","TEP","compcodeR","C1: Density (sim)",1.60320641282565e-05,NA,19.6
+"C","TEP","compcodeR","C2: Modularity (real)",0.6015625,NA,19.6
+"C","TEP","compcodeR","C2: Modularity (sim)",0,NA,19.6
+"C","TEP","compcodeR","C3: AvgDegree (real)",0.064,NA,19.6
+"C","TEP","compcodeR","C3: AvgDegree (sim)",0.008,NA,19.6
+"C","TEP","compcodeR","C4: Clustering (real)",0.870967741935484,NA,19.6
+"C","TEP","compcodeR","C4: Clustering (sim)",0,NA,19.6
+"C","TEP","compcodeR","C5: RelErr Density",0.875,TRUE,19.6
+"C","TEP","compcodeR","C6: RelErr Modularity",1,TRUE,19.6
+"C","TEP","compcodeR","C7: RelErr Degree",0.875,TRUE,19.6
+"C","TEP","compcodeR","C8: RelErr Clustering",1,TRUE,19.6
+"D","TEP","compcodeR","D1: ISE mean",8.07452970349111,TRUE,19.6
+"D","TEP","compcodeR","D1: ISE SD",0,TRUE,19.6
+"D","TEP","compcodeR","D1: ISE CV",0,TRUE,19.6
+"D","TEP","compcodeR","D2: KS mean",0.256333333333333,TRUE,19.6
+"D","TEP","compcodeR","D2: KS SD",0,TRUE,19.6
+"E","TEP","compcodeR","E1: ROC AUC",0.523976210012977,FALSE,19.6
+"E","TEP","compcodeR","E1: PR AUC",0.0946867909156037,FALSE,19.6
+"E","TEP","compcodeR","E1: Precision",0.19205298013245,FALSE,19.6
+"E","TEP","compcodeR","E1: Recall",0.158469945355191,FALSE,19.6
+"E","TEP","compcodeR","E1: F1",0.173652694610778,FALSE,19.6
+"E","TEP","compcodeR","E2: Jaccard",0.0950819672131148,FALSE,19.6
+"A","TEP","powsimR","A1: MV ISE",4.13895297831509,TRUE,19.4
+"A","TEP","powsimR","A2: logCPM KS",0.265333333333333,TRUE,19.4
+"A","TEP","powsimR","A3: LibSize KS",0.37,TRUE,19.4
+"A","TEP","powsimR","A4: Zeros/gene KS",0.164,TRUE,19.4
+"A","TEP","powsimR","A5: Zeros/sample KS",0.49,TRUE,19.4
+"A","TEP","powsimR","A6: BCV KS",0.501666666666667,TRUE,19.4
+"B","TEP","powsimR","B1: GG Frobenius",712.169196697137,TRUE,19.4
+"B","TEP","powsimR","B2: SS Frobenius",18.5247276201912,TRUE,19.4
+"B","TEP","powsimR","B3: RV coefficient",0.985387013867451,FALSE,19.4
+"B","TEP","powsimR","B4: Procrustes M2",1.31221096029172,TRUE,19.4
+"B","TEP","powsimR","B5: PVE correlation",0.968366467871798,FALSE,19.4
+"C","TEP","powsimR","C1: Density (real)",0.000128256513026052,NA,19.4
+"C","TEP","powsimR","C1: Density (sim)",0,NA,19.4
+"C","TEP","powsimR","C2: Modularity (real)",0.6015625,NA,19.4
+"C","TEP","powsimR","C2: Modularity (sim)",NA,NA,19.4
+"C","TEP","powsimR","C3: AvgDegree (real)",0.064,NA,19.4
+"C","TEP","powsimR","C3: AvgDegree (sim)",0,NA,19.4
+"C","TEP","powsimR","C4: Clustering (real)",0.870967741935484,NA,19.4
+"C","TEP","powsimR","C4: Clustering (sim)",NA,NA,19.4
+"C","TEP","powsimR","C5: RelErr Density",1,TRUE,19.4
+"C","TEP","powsimR","C6: RelErr Modularity",NA,TRUE,19.4
+"C","TEP","powsimR","C7: RelErr Degree",1,TRUE,19.4
+"C","TEP","powsimR","C8: RelErr Clustering",NA,TRUE,19.4
+"D","TEP","powsimR","D1: ISE mean",4.13895297831509,TRUE,19.4
+"D","TEP","powsimR","D1: ISE SD",0,TRUE,19.4
+"D","TEP","powsimR","D1: ISE CV",0,TRUE,19.4
+"D","TEP","powsimR","D2: KS mean",0.265333333333333,TRUE,19.4
+"D","TEP","powsimR","D2: KS SD",0,TRUE,19.4
+"E","TEP","powsimR","E1: ROC AUC",0.500266725637281,FALSE,19.4
+"E","TEP","powsimR","E1: PR AUC",0.0671482889583175,FALSE,19.4
+"E","TEP","powsimR","E1: Precision",0.111111111111111,FALSE,19.4
+"E","TEP","powsimR","E1: Recall",0.0218579234972678,FALSE,19.4
+"E","TEP","powsimR","E1: F1",0.0365296803652968,FALSE,19.4
+"E","TEP","powsimR","E2: Jaccard",0.0186046511627907,FALSE,19.4
+"A","TEP","SimSeq","A1: MV ISE",2.40047543139279,TRUE,5.5
+"A","TEP","SimSeq","A2: logCPM KS",0.171,TRUE,5.5
+"A","TEP","SimSeq","A3: LibSize KS",0.266666666666667,TRUE,5.5
+"A","TEP","SimSeq","A4: Zeros/gene KS",0.346,TRUE,5.5
+"A","TEP","SimSeq","A5: Zeros/sample KS",0.633333333333333,TRUE,5.5
+"A","TEP","SimSeq","A6: BCV KS",0.48,TRUE,5.5
+"B","TEP","SimSeq","B1: GG Frobenius",883.448079196156,TRUE,5.5
+"B","TEP","SimSeq","B2: SS Frobenius",4.22237777270279,TRUE,5.5
+"B","TEP","SimSeq","B3: RV coefficient",0.988086799759805,FALSE,5.5
+"B","TEP","SimSeq","B4: Procrustes M2",2.06960645796473,TRUE,5.5
+"B","TEP","SimSeq","B5: PVE correlation",0.955101960879014,FALSE,5.5
+"C","TEP","SimSeq","C1: Density (real)",0.00013627254509018,NA,5.5
+"C","TEP","SimSeq","C1: Density (sim)",0.000392785571142285,NA,5.5
+"C","TEP","SimSeq","C2: Modularity (real)",0.538062283737024,NA,5.5
+"C","TEP","SimSeq","C2: Modularity (sim)",0.786339025406081,NA,5.5
+"C","TEP","SimSeq","C3: AvgDegree (real)",0.068,NA,5.5
+"C","TEP","SimSeq","C3: AvgDegree (sim)",0.196,NA,5.5
+"C","TEP","SimSeq","C4: Clustering (real)",0.685714285714286,NA,5.5
+"C","TEP","SimSeq","C4: Clustering (sim)",0.768595041322314,NA,5.5
+"C","TEP","SimSeq","C5: RelErr Density",1.88235294117647,TRUE,5.5
+"C","TEP","SimSeq","C6: RelErr Modularity",0.461427513455675,TRUE,5.5
+"C","TEP","SimSeq","C7: RelErr Degree",1.88235294117647,TRUE,5.5
+"C","TEP","SimSeq","C8: RelErr Clustering",0.120867768595041,TRUE,5.5
+"D","TEP","SimSeq","D1: ISE mean",2.40047543139279,TRUE,5.5
+"D","TEP","SimSeq","D1: ISE SD",0,TRUE,5.5
+"D","TEP","SimSeq","D1: ISE CV",0,TRUE,5.5
+"D","TEP","SimSeq","D2: KS mean",0.171,TRUE,5.5
+"D","TEP","SimSeq","D2: KS SD",0,TRUE,5.5
+"E","TEP","SimSeq","E1: ROC AUC",NA,FALSE,5.5
+"E","TEP","SimSeq","E1: PR AUC",NA,FALSE,5.5
+"E","TEP","SimSeq","E1: Precision",NA,FALSE,5.5
+"E","TEP","SimSeq","E1: Recall",NA,FALSE,5.5
+"E","TEP","SimSeq","E1: F1",NA,FALSE,5.5
+"E","TEP","SimSeq","E2: Jaccard",NA,FALSE,5.5
+"A","TEP","seqgendiff","A1: MV ISE",0.0442935473172951,TRUE,14.5
+"A","TEP","seqgendiff","A2: logCPM KS",0.0113333333333333,TRUE,14.5
+"A","TEP","seqgendiff","A3: LibSize KS",0.05,TRUE,14.5
+"A","TEP","seqgendiff","A4: Zeros/gene KS",0.0176666666666667,TRUE,14.5
+"A","TEP","seqgendiff","A5: Zeros/sample KS",0.06,TRUE,14.5
+"A","TEP","seqgendiff","A6: BCV KS",0.0323333333333333,TRUE,14.5
+"B","TEP","seqgendiff","B1: GG Frobenius",102.584763676525,TRUE,14.5
+"B","TEP","seqgendiff","B2: SS Frobenius",16.5575121909878,TRUE,14.5
+"B","TEP","seqgendiff","B3: RV coefficient",0.97862730326284,FALSE,14.5
+"B","TEP","seqgendiff","B4: Procrustes M2",2.05971750318441,TRUE,14.5
+"B","TEP","seqgendiff","B5: PVE correlation",0.999786555077777,FALSE,14.5
+"C","TEP","seqgendiff","C1: Density (real)",0.000128256513026052,NA,14.5
+"C","TEP","seqgendiff","C1: Density (sim)",0.00013627254509018,NA,14.5
+"C","TEP","seqgendiff","C2: Modularity (real)",0.6015625,NA,14.5
+"C","TEP","seqgendiff","C2: Modularity (sim)",0.657439446366782,NA,14.5
+"C","TEP","seqgendiff","C3: AvgDegree (real)",0.064,NA,14.5
+"C","TEP","seqgendiff","C3: AvgDegree (sim)",0.068,NA,14.5
+"C","TEP","seqgendiff","C4: Clustering (real)",0.870967741935484,NA,14.5
+"C","TEP","seqgendiff","C4: Clustering (sim)",0.8,NA,14.5
+"C","TEP","seqgendiff","C5: RelErr Density",0.0625000000000001,TRUE,14.5
+"C","TEP","seqgendiff","C6: RelErr Modularity",0.0928863524019233,TRUE,14.5
+"C","TEP","seqgendiff","C7: RelErr Degree",0.0625000000000001,TRUE,14.5
+"C","TEP","seqgendiff","C8: RelErr Clustering",0.0814814814814816,TRUE,14.5
+"D","TEP","seqgendiff","D1: ISE mean",0.0442935473172951,TRUE,14.5
+"D","TEP","seqgendiff","D1: ISE SD",0,TRUE,14.5
+"D","TEP","seqgendiff","D1: ISE CV",0,TRUE,14.5
+"D","TEP","seqgendiff","D2: KS mean",0.0113333333333333,TRUE,14.5
+"D","TEP","seqgendiff","D2: KS SD",0,TRUE,14.5
+"E","TEP","seqgendiff","E1: ROC AUC",0.456427699893892,FALSE,14.5
+"E","TEP","seqgendiff","E1: PR AUC",0.056133869019585,FALSE,14.5
+"E","TEP","seqgendiff","E1: Precision",0.033112582781457,FALSE,14.5
+"E","TEP","seqgendiff","E1: Recall",0.0273224043715847,FALSE,14.5
+"E","TEP","seqgendiff","E1: F1",0.029940119760479,FALSE,14.5
+"E","TEP","seqgendiff","E2: Jaccard",0.0151975683890578,FALSE,14.5
+"A","TEP","SPsimSeq","A1: MV ISE",0.815888823216263,TRUE,14.6
+"A","TEP","SPsimSeq","A2: logCPM KS",0.041,TRUE,14.6
+"A","TEP","SPsimSeq","A3: LibSize KS",0.2,TRUE,14.6
+"A","TEP","SPsimSeq","A4: Zeros/gene KS",0.04,TRUE,14.6
+"A","TEP","SPsimSeq","A5: Zeros/sample KS",0.24,TRUE,14.6
+"A","TEP","SPsimSeq","A6: BCV KS",0.121,TRUE,14.6
+"B","TEP","SPsimSeq","B1: GG Frobenius",764.92939421055,TRUE,14.6
+"B","TEP","SPsimSeq","B2: SS Frobenius",15.6322066285672,TRUE,14.6
+"B","TEP","SPsimSeq","B3: RV coefficient",0.98656138550083,FALSE,14.6
+"B","TEP","SPsimSeq","B4: Procrustes M2",1.88300578183188,TRUE,14.6
+"B","TEP","SPsimSeq","B5: PVE correlation",0.990466461474593,FALSE,14.6
+"C","TEP","SPsimSeq","C1: Density (real)",0.000128256513026052,NA,14.6
+"C","TEP","SPsimSeq","C1: Density (sim)",0.00197995991983968,NA,14.6
+"C","TEP","SPsimSeq","C2: Modularity (real)",0.6015625,NA,14.6
+"C","TEP","SPsimSeq","C2: Modularity (sim)",0.986903571604187,NA,14.6
+"C","TEP","SPsimSeq","C3: AvgDegree (real)",0.064,NA,14.6
+"C","TEP","SPsimSeq","C3: AvgDegree (sim)",0.988,NA,14.6
+"C","TEP","SPsimSeq","C4: Clustering (real)",0.870967741935484,NA,14.6
+"C","TEP","SPsimSeq","C4: Clustering (sim)",1,NA,14.6
+"C","TEP","SPsimSeq","C5: RelErr Density",14.4375,TRUE,14.6
+"C","TEP","SPsimSeq","C6: RelErr Modularity",0.640566976173193,TRUE,14.6
+"C","TEP","SPsimSeq","C7: RelErr Degree",14.4375,TRUE,14.6
+"C","TEP","SPsimSeq","C8: RelErr Clustering",0.148148148148148,TRUE,14.6
+"D","TEP","SPsimSeq","D1: ISE mean",0.815888823216263,TRUE,14.6
+"D","TEP","SPsimSeq","D1: ISE SD",0,TRUE,14.6
+"D","TEP","SPsimSeq","D1: ISE CV",0,TRUE,14.6
+"D","TEP","SPsimSeq","D2: KS mean",0.041,TRUE,14.6
+"D","TEP","SPsimSeq","D2: KS SD",0,TRUE,14.6
+"E","TEP","SPsimSeq","E1: ROC AUC",0.573910159046073,FALSE,14.6
+"E","TEP","SPsimSeq","E1: PR AUC",0.0898941472242657,FALSE,14.6
+"E","TEP","SPsimSeq","E1: Precision",0.147286821705426,FALSE,14.6
+"E","TEP","SPsimSeq","E1: Recall",0.103825136612022,FALSE,14.6
+"E","TEP","SPsimSeq","E1: F1",0.121794871794872,FALSE,14.6
+"E","TEP","SPsimSeq","E2: Jaccard",0.0648464163822526,FALSE,14.6
+"A","TEP","Splatter","A1: MV ISE",3.82655616354729,TRUE,15.9
+"A","TEP","Splatter","A2: logCPM KS",0.195333333333333,TRUE,15.9
+"A","TEP","Splatter","A3: LibSize KS",0.11,TRUE,15.9
+"A","TEP","Splatter","A4: Zeros/gene KS",0.480666666666667,TRUE,15.9
+"A","TEP","Splatter","A5: Zeros/sample KS",0.46,TRUE,15.9
+"A","TEP","Splatter","A6: BCV KS",0.783,TRUE,15.9
+"B","TEP","Splatter","B1: GG Frobenius",700.561333585383,TRUE,15.9
+"B","TEP","Splatter","B2: SS Frobenius",20.7654962097551,TRUE,15.9
+"B","TEP","Splatter","B3: RV coefficient",0.988048786752081,FALSE,15.9
+"B","TEP","Splatter","B4: Procrustes M2",1.46745827037724,TRUE,15.9
+"B","TEP","Splatter","B5: PVE correlation",0.998799393480563,FALSE,15.9
+"C","TEP","Splatter","C1: Density (real)",0.000128256513026052,NA,15.9
+"C","TEP","Splatter","C1: Density (sim)",0,NA,15.9
+"C","TEP","Splatter","C2: Modularity (real)",0.6015625,NA,15.9
+"C","TEP","Splatter","C2: Modularity (sim)",NA,NA,15.9
+"C","TEP","Splatter","C3: AvgDegree (real)",0.064,NA,15.9
+"C","TEP","Splatter","C3: AvgDegree (sim)",0,NA,15.9
+"C","TEP","Splatter","C4: Clustering (real)",0.870967741935484,NA,15.9
+"C","TEP","Splatter","C4: Clustering (sim)",NA,NA,15.9
+"C","TEP","Splatter","C5: RelErr Density",1,TRUE,15.9
+"C","TEP","Splatter","C6: RelErr Modularity",NA,TRUE,15.9
+"C","TEP","Splatter","C7: RelErr Degree",1,TRUE,15.9
+"C","TEP","Splatter","C8: RelErr Clustering",NA,TRUE,15.9
+"D","TEP","Splatter","D1: ISE mean",3.82655616354729,TRUE,15.9
+"D","TEP","Splatter","D1: ISE SD",0,TRUE,15.9
+"D","TEP","Splatter","D1: ISE CV",0,TRUE,15.9
+"D","TEP","Splatter","D2: KS mean",0.195333333333333,TRUE,15.9
+"D","TEP","Splatter","D2: KS SD",0,TRUE,15.9
+"E","TEP","Splatter","E1: ROC AUC",0.521310893462991,FALSE,15.9
+"E","TEP","Splatter","E1: PR AUC",0.0700360495633863,FALSE,15.9
+"E","TEP","Splatter","E1: Precision",0,FALSE,15.9
+"E","TEP","Splatter","E1: Recall",0,FALSE,15.9
+"E","TEP","Splatter","E1: F1",0,FALSE,15.9
+"E","TEP","Splatter","E2: Jaccard",0,FALSE,15.9
+"A","TEP","SimBU","A1: MV ISE",13.8463735032914,TRUE,14.5
+"A","TEP","SimBU","A2: logCPM KS",0.362666666666667,TRUE,14.5
+"A","TEP","SimBU","A3: LibSize KS",0.59,TRUE,14.5
+"A","TEP","SimBU","A4: Zeros/gene KS",0.993666666666667,TRUE,14.5
+"A","TEP","SimBU","A5: Zeros/sample KS",1,TRUE,14.5
+"A","TEP","SimBU","A6: BCV KS",0.999,TRUE,14.5
+"B","TEP","SimBU","B1: GG Frobenius",1261.62092470954,TRUE,14.5
+"B","TEP","SimBU","B2: SS Frobenius",61.6899594693416,TRUE,14.5
+"B","TEP","SimBU","B3: RV coefficient",0.98935310118709,FALSE,14.5
+"B","TEP","SimBU","B4: Procrustes M2",2.58180136904571,TRUE,14.5
+"B","TEP","SimBU","B5: PVE correlation",0.989376257732857,FALSE,14.5
+"C","TEP","SimBU","C1: Density (real)",0.000128256513026052,NA,14.5
+"C","TEP","SimBU","C1: Density (sim)",0.240929859719439,NA,14.5
+"C","TEP","SimBU","C2: Modularity (real)",0.6015625,NA,14.5
+"C","TEP","SimBU","C2: Modularity (sim)",0.2440824699537,NA,14.5
+"C","TEP","SimBU","C3: AvgDegree (real)",0.064,NA,14.5
+"C","TEP","SimBU","C3: AvgDegree (sim)",120.224,NA,14.5
+"C","TEP","SimBU","C4: Clustering (real)",0.870967741935484,NA,14.5
+"C","TEP","SimBU","C4: Clustering (sim)",0.730206300541976,NA,14.5
+"C","TEP","SimBU","C5: RelErr Density",1877.5,TRUE,14.5
+"C","TEP","SimBU","C6: RelErr Modularity",0.594252517479564,TRUE,14.5
+"C","TEP","SimBU","C7: RelErr Degree",1877.5,TRUE,14.5
+"C","TEP","SimBU","C8: RelErr Clustering",0.16161498826662,TRUE,14.5
+"D","TEP","SimBU","D1: ISE mean",13.8463735032914,TRUE,14.5
+"D","TEP","SimBU","D1: ISE SD",0,TRUE,14.5
+"D","TEP","SimBU","D1: ISE CV",0,TRUE,14.5
+"D","TEP","SimBU","D2: KS mean",0.362666666666667,TRUE,14.5
+"D","TEP","SimBU","D2: KS SD",0,TRUE,14.5
+"E","TEP","SimBU","E1: ROC AUC",0.500532481363152,FALSE,14.5
+"E","TEP","SimBU","E1: PR AUC",0.0636264679980526,FALSE,14.5
+"E","TEP","SimBU","E1: Precision",0,FALSE,14.5
+"E","TEP","SimBU","E1: Recall",0,FALSE,14.5
+"E","TEP","SimBU","E1: F1",0,FALSE,14.5
+"E","TEP","SimBU","E2: Jaccard",0,FALSE,14.5
+"A","NSCLC","compcodeR","A1: MV ISE",0.59612315432861,TRUE,4.3
+"A","NSCLC","compcodeR","A2: logCPM KS",0.0273333333333333,TRUE,4.3
+"A","NSCLC","compcodeR","A3: LibSize KS",0.25,TRUE,4.3
+"A","NSCLC","compcodeR","A4: Zeros/gene KS",0.149333333333333,TRUE,4.3
+"A","NSCLC","compcodeR","A5: Zeros/sample KS",0.25,TRUE,4.3
+"A","NSCLC","compcodeR","A6: BCV KS",0.616333333333333,TRUE,4.3
+"B","NSCLC","compcodeR","B1: GG Frobenius",1317.69346287613,TRUE,4.3
+"B","NSCLC","compcodeR","B2: SS Frobenius",1.88503626077352,TRUE,4.3
+"B","NSCLC","compcodeR","B3: RV coefficient",0.999212044506143,FALSE,4.3
+"B","NSCLC","compcodeR","B4: Procrustes M2",1.58248815372196,TRUE,4.3
+"B","NSCLC","compcodeR","B5: PVE correlation",0.965028725626839,FALSE,4.3
+"C","NSCLC","compcodeR","C1: Density (real)",0.029434869739479,NA,4.3
+"C","NSCLC","compcodeR","C1: Density (sim)",0,NA,4.3
+"C","NSCLC","compcodeR","C2: Modularity (real)",0.279921569814079,NA,4.3
+"C","NSCLC","compcodeR","C2: Modularity (sim)",NA,NA,4.3
+"C","NSCLC","compcodeR","C3: AvgDegree (real)",14.688,NA,4.3
+"C","NSCLC","compcodeR","C3: AvgDegree (sim)",0,NA,4.3
+"C","NSCLC","compcodeR","C4: Clustering (real)",0.726702508960573,NA,4.3
+"C","NSCLC","compcodeR","C4: Clustering (sim)",NA,NA,4.3
+"C","NSCLC","compcodeR","C5: RelErr Density",1,TRUE,4.3
+"C","NSCLC","compcodeR","C6: RelErr Modularity",NA,TRUE,4.3
+"C","NSCLC","compcodeR","C7: RelErr Degree",1,TRUE,4.3
+"C","NSCLC","compcodeR","C8: RelErr Clustering",NA,TRUE,4.3
+"D","NSCLC","compcodeR","D1: ISE mean",0.59612315432861,TRUE,4.3
+"D","NSCLC","compcodeR","D1: ISE SD",0,TRUE,4.3
+"D","NSCLC","compcodeR","D1: ISE CV",0,TRUE,4.3
+"D","NSCLC","compcodeR","D2: KS mean",0.0273333333333333,TRUE,4.3
+"D","NSCLC","compcodeR","D2: KS SD",0,TRUE,4.3
+"E","NSCLC","compcodeR","E1: ROC AUC",NA,FALSE,4.3
+"E","NSCLC","compcodeR","E1: PR AUC",NA,FALSE,4.3
+"E","NSCLC","compcodeR","E1: Precision",NA,FALSE,4.3
+"E","NSCLC","compcodeR","E1: Recall",NA,FALSE,4.3
+"E","NSCLC","compcodeR","E1: F1",NA,FALSE,4.3
+"E","NSCLC","compcodeR","E2: Jaccard",NA,FALSE,4.3
+"A","NSCLC","powsimR","A1: MV ISE",0.208694707554387,TRUE,4.3
+"A","NSCLC","powsimR","A2: logCPM KS",0.0176666666666667,TRUE,4.3
+"A","NSCLC","powsimR","A3: LibSize KS",0.28,TRUE,4.3
+"A","NSCLC","powsimR","A4: Zeros/gene KS",0.0726666666666667,TRUE,4.3
+"A","NSCLC","powsimR","A5: Zeros/sample KS",0.28,TRUE,4.3
+"A","NSCLC","powsimR","A6: BCV KS",0.264333333333333,TRUE,4.3
+"B","NSCLC","powsimR","B1: GG Frobenius",1292.98928143644,TRUE,4.3
+"B","NSCLC","powsimR","B2: SS Frobenius",1.87590993629564,TRUE,4.3
+"B","NSCLC","powsimR","B3: RV coefficient",0.999097560529158,FALSE,4.3
+"B","NSCLC","powsimR","B4: Procrustes M2",1.67712614039969,TRUE,4.3
+"B","NSCLC","powsimR","B5: PVE correlation",0.922649452925147,FALSE,4.3
+"C","NSCLC","powsimR","C1: Density (real)",0.0260761523046092,NA,4.3
+"C","NSCLC","powsimR","C1: Density (sim)",0,NA,4.3
+"C","NSCLC","powsimR","C2: Modularity (real)",0.299462181519596,NA,4.3
+"C","NSCLC","powsimR","C2: Modularity (sim)",NA,NA,4.3
+"C","NSCLC","powsimR","C3: AvgDegree (real)",13.012,NA,4.3
+"C","NSCLC","powsimR","C3: AvgDegree (sim)",0,NA,4.3
+"C","NSCLC","powsimR","C4: Clustering (real)",0.726523802971932,NA,4.3
+"C","NSCLC","powsimR","C4: Clustering (sim)",NA,NA,4.3
+"C","NSCLC","powsimR","C5: RelErr Density",1,TRUE,4.3
+"C","NSCLC","powsimR","C6: RelErr Modularity",NA,TRUE,4.3
+"C","NSCLC","powsimR","C7: RelErr Degree",1,TRUE,4.3
+"C","NSCLC","powsimR","C8: RelErr Clustering",NA,TRUE,4.3
+"D","NSCLC","powsimR","D1: ISE mean",0.208694707554387,TRUE,4.3
+"D","NSCLC","powsimR","D1: ISE SD",0,TRUE,4.3
+"D","NSCLC","powsimR","D1: ISE CV",0,TRUE,4.3
+"D","NSCLC","powsimR","D2: KS mean",0.0176666666666667,TRUE,4.3
+"D","NSCLC","powsimR","D2: KS SD",0,TRUE,4.3
+"E","NSCLC","powsimR","E1: ROC AUC",NA,FALSE,4.3
+"E","NSCLC","powsimR","E1: PR AUC",NA,FALSE,4.3
+"E","NSCLC","powsimR","E1: Precision",NA,FALSE,4.3
+"E","NSCLC","powsimR","E1: Recall",NA,FALSE,4.3
+"E","NSCLC","powsimR","E1: F1",NA,FALSE,4.3
+"E","NSCLC","powsimR","E2: Jaccard",NA,FALSE,4.3
+"A","NSCLC","SimSeq","A1: MV ISE",0.107735150763388,TRUE,3
+"A","NSCLC","SimSeq","A2: logCPM KS",0.0193333333333333,TRUE,3
+"A","NSCLC","SimSeq","A3: LibSize KS",0.25,TRUE,3
+"A","NSCLC","SimSeq","A4: Zeros/gene KS",0.0153333333333333,TRUE,3
+"A","NSCLC","SimSeq","A5: Zeros/sample KS",0.25,TRUE,3
+"A","NSCLC","SimSeq","A6: BCV KS",0.204666666666667,TRUE,3
+"B","NSCLC","SimSeq","B1: GG Frobenius",1048.92917223736,TRUE,3
+"B","NSCLC","SimSeq","B2: SS Frobenius",0.548950714960708,TRUE,3
+"B","NSCLC","SimSeq","B3: RV coefficient",0.999677472233522,FALSE,3
+"B","NSCLC","SimSeq","B4: Procrustes M2",1.76582177147807,TRUE,3
+"B","NSCLC","SimSeq","B5: PVE correlation",0.981305685686891,FALSE,3
+"C","NSCLC","SimSeq","C1: Density (real)",0.0298436873747495,NA,3
+"C","NSCLC","SimSeq","C1: Density (sim)",0.0300681362725451,NA,3
+"C","NSCLC","SimSeq","C2: Modularity (real)",0.613316983543939,NA,3
+"C","NSCLC","SimSeq","C2: Modularity (sim)",0.654845333699692,NA,3
+"C","NSCLC","SimSeq","C3: AvgDegree (real)",14.892,NA,3
+"C","NSCLC","SimSeq","C3: AvgDegree (sim)",15.004,NA,3
+"C","NSCLC","SimSeq","C4: Clustering (real)",0.519206160339447,NA,3
+"C","NSCLC","SimSeq","C4: Clustering (sim)",0.588508346475437,NA,3
+"C","NSCLC","SimSeq","C5: RelErr Density",0.00752081654579636,TRUE,3
+"C","NSCLC","SimSeq","C6: RelErr Modularity",0.0677110715502917,TRUE,3
+"C","NSCLC","SimSeq","C7: RelErr Degree",0.00752081654579641,TRUE,3
+"C","NSCLC","SimSeq","C8: RelErr Clustering",0.133477203141583,TRUE,3
+"D","NSCLC","SimSeq","D1: ISE mean",0.107735150763388,TRUE,3
+"D","NSCLC","SimSeq","D1: ISE SD",0,TRUE,3
+"D","NSCLC","SimSeq","D1: ISE CV",0,TRUE,3
+"D","NSCLC","SimSeq","D2: KS mean",0.0193333333333333,TRUE,3
+"D","NSCLC","SimSeq","D2: KS SD",0,TRUE,3
+"E","NSCLC","SimSeq","E1: ROC AUC",NA,FALSE,3
+"E","NSCLC","SimSeq","E1: PR AUC",NA,FALSE,3
+"E","NSCLC","SimSeq","E1: Precision",NA,FALSE,3
+"E","NSCLC","SimSeq","E1: Recall",NA,FALSE,3
+"E","NSCLC","SimSeq","E1: F1",NA,FALSE,3
+"E","NSCLC","SimSeq","E2: Jaccard",NA,FALSE,3
+"A","NSCLC","seqgendiff","A1: MV ISE",0.0805250618876358,TRUE,5.4
+"A","NSCLC","seqgendiff","A2: logCPM KS",0.0116666666666667,TRUE,5.4
+"A","NSCLC","seqgendiff","A3: LibSize KS",0.16,TRUE,5.4
+"A","NSCLC","seqgendiff","A4: Zeros/gene KS",0.0206666666666667,TRUE,5.4
+"A","NSCLC","seqgendiff","A5: Zeros/sample KS",0.28,TRUE,5.4
+"A","NSCLC","seqgendiff","A6: BCV KS",0.056,TRUE,5.4
+"B","NSCLC","seqgendiff","B1: GG Frobenius",220.41631422157,TRUE,5.4
+"B","NSCLC","seqgendiff","B2: SS Frobenius",2.73479322735838,TRUE,5.4
+"B","NSCLC","seqgendiff","B3: RV coefficient",0.998068064314548,FALSE,5.4
+"B","NSCLC","seqgendiff","B4: Procrustes M2",1.81326658065733,TRUE,5.4
+"B","NSCLC","seqgendiff","B5: PVE correlation",0.999729327409004,FALSE,5.4
+"C","NSCLC","seqgendiff","C1: Density (real)",0.0260761523046092,NA,5.4
+"C","NSCLC","seqgendiff","C1: Density (sim)",0.0248176352705411,NA,5.4
+"C","NSCLC","seqgendiff","C2: Modularity (real)",0.300827186973665,NA,5.4
+"C","NSCLC","seqgendiff","C2: Modularity (sim)",0.482625378499556,NA,5.4
+"C","NSCLC","seqgendiff","C3: AvgDegree (real)",13.012,NA,5.4
+"C","NSCLC","seqgendiff","C3: AvgDegree (sim)",12.384,NA,5.4
+"C","NSCLC","seqgendiff","C4: Clustering (real)",0.726523802971932,NA,5.4
+"C","NSCLC","seqgendiff","C4: Clustering (sim)",0.712994376010383,NA,5.4
+"C","NSCLC","seqgendiff","C5: RelErr Density",0.0482631417153396,TRUE,5.4
+"C","NSCLC","seqgendiff","C6: RelErr Modularity",0.604327665178104,TRUE,5.4
+"C","NSCLC","seqgendiff","C7: RelErr Degree",0.0482631417153397,TRUE,5.4
+"C","NSCLC","seqgendiff","C8: RelErr Clustering",0.0186221386088182,TRUE,5.4
+"D","NSCLC","seqgendiff","D1: ISE mean",0.0805250618876358,TRUE,5.4
+"D","NSCLC","seqgendiff","D1: ISE SD",0,TRUE,5.4
+"D","NSCLC","seqgendiff","D1: ISE CV",0,TRUE,5.4
+"D","NSCLC","seqgendiff","D2: KS mean",0.0116666666666667,TRUE,5.4
+"D","NSCLC","seqgendiff","D2: KS SD",0,TRUE,5.4
+"E","NSCLC","seqgendiff","E1: ROC AUC",NA,FALSE,5.4
+"E","NSCLC","seqgendiff","E1: PR AUC",NA,FALSE,5.4
+"E","NSCLC","seqgendiff","E1: Precision",NA,FALSE,5.4
+"E","NSCLC","seqgendiff","E1: Recall",NA,FALSE,5.4
+"E","NSCLC","seqgendiff","E1: F1",NA,FALSE,5.4
+"E","NSCLC","seqgendiff","E2: Jaccard",NA,FALSE,5.4
+"A","NSCLC","SPsimSeq","A1: MV ISE",0.24275412636443,TRUE,5.4
+"A","NSCLC","SPsimSeq","A2: logCPM KS",0.0536666666666667,TRUE,5.4
+"A","NSCLC","SPsimSeq","A3: LibSize KS",0.52,TRUE,5.4
+"A","NSCLC","SPsimSeq","A4: Zeros/gene KS",0.054,TRUE,5.4
+"A","NSCLC","SPsimSeq","A5: Zeros/sample KS",0.36,TRUE,5.4
+"A","NSCLC","SPsimSeq","A6: BCV KS",0.118333333333333,TRUE,5.4
+"B","NSCLC","SPsimSeq","B1: GG Frobenius",1513.59829495596,TRUE,5.4
+"B","NSCLC","SPsimSeq","B2: SS Frobenius",2.54368180700614,TRUE,5.4
+"B","NSCLC","SPsimSeq","B3: RV coefficient",0.998977013511248,FALSE,5.4
+"B","NSCLC","SPsimSeq","B4: Procrustes M2",2.12593225151269,TRUE,5.4
+"B","NSCLC","SPsimSeq","B5: PVE correlation",0.888694782127013,FALSE,5.4
+"C","NSCLC","SPsimSeq","C1: Density (real)",0.0260761523046092,NA,5.4
+"C","NSCLC","SPsimSeq","C1: Density (sim)",0.00471342685370741,NA,5.4
+"C","NSCLC","SPsimSeq","C2: Modularity (real)",0.303107283314539,NA,5.4
+"C","NSCLC","SPsimSeq","C2: Modularity (sim)",0.799487482067657,NA,5.4
+"C","NSCLC","SPsimSeq","C3: AvgDegree (real)",13.012,NA,5.4
+"C","NSCLC","SPsimSeq","C3: AvgDegree (sim)",2.352,NA,5.4
+"C","NSCLC","SPsimSeq","C4: Clustering (real)",0.726523802971932,NA,5.4
+"C","NSCLC","SPsimSeq","C4: Clustering (sim)",0.549357113231024,NA,5.4
+"C","NSCLC","SPsimSeq","C5: RelErr Density",0.819243774976944,TRUE,5.4
+"C","NSCLC","SPsimSeq","C6: RelErr Modularity",1.63763863845534,TRUE,5.4
+"C","NSCLC","SPsimSeq","C7: RelErr Degree",0.819243774976944,TRUE,5.4
+"C","NSCLC","SPsimSeq","C8: RelErr Clustering",0.243855313502718,TRUE,5.4
+"D","NSCLC","SPsimSeq","D1: ISE mean",0.24275412636443,TRUE,5.4
+"D","NSCLC","SPsimSeq","D1: ISE SD",0,TRUE,5.4
+"D","NSCLC","SPsimSeq","D1: ISE CV",0,TRUE,5.4
+"D","NSCLC","SPsimSeq","D2: KS mean",0.0536666666666667,TRUE,5.4
+"D","NSCLC","SPsimSeq","D2: KS SD",0,TRUE,5.4
+"E","NSCLC","SPsimSeq","E1: ROC AUC",NA,FALSE,5.4
+"E","NSCLC","SPsimSeq","E1: PR AUC",NA,FALSE,5.4
+"E","NSCLC","SPsimSeq","E1: Precision",NA,FALSE,5.4
+"E","NSCLC","SPsimSeq","E1: Recall",NA,FALSE,5.4
+"E","NSCLC","SPsimSeq","E1: F1",NA,FALSE,5.4
+"E","NSCLC","SPsimSeq","E2: Jaccard",NA,FALSE,5.4
+"A","NSCLC","Splatter","A1: MV ISE",0.599182122523248,TRUE,5.3
+"A","NSCLC","Splatter","A2: logCPM KS",0.135,TRUE,5.3
+"A","NSCLC","Splatter","A3: LibSize KS",0.24,TRUE,5.3
+"A","NSCLC","Splatter","A4: Zeros/gene KS",0.12,TRUE,5.3
+"A","NSCLC","Splatter","A5: Zeros/sample KS",0.92,TRUE,5.3
+"A","NSCLC","Splatter","A6: BCV KS",0.550666666666667,TRUE,5.3
+"B","NSCLC","Splatter","B1: GG Frobenius",1297.28887273365,TRUE,5.3
+"B","NSCLC","Splatter","B2: SS Frobenius",3.04404897221046,TRUE,5.3
+"B","NSCLC","Splatter","B3: RV coefficient",0.999278185812845,FALSE,5.3
+"B","NSCLC","Splatter","B4: Procrustes M2",1.52562969161992,TRUE,5.3
+"B","NSCLC","Splatter","B5: PVE correlation",0.95675992558733,FALSE,5.3
+"C","NSCLC","Splatter","C1: Density (real)",0.0260761523046092,NA,5.3
+"C","NSCLC","Splatter","C1: Density (sim)",0.000160320641282565,NA,5.3
+"C","NSCLC","Splatter","C2: Modularity (real)",0.303105582314285,NA,5.3
+"C","NSCLC","Splatter","C2: Modularity (sim)",0.28875,NA,5.3
+"C","NSCLC","Splatter","C3: AvgDegree (real)",13.012,NA,5.3
+"C","NSCLC","Splatter","C3: AvgDegree (sim)",0.08,NA,5.3
+"C","NSCLC","Splatter","C4: Clustering (real)",0.726523802971932,NA,5.3
+"C","NSCLC","Splatter","C4: Clustering (sim)",0.328125,NA,5.3
+"C","NSCLC","Splatter","C5: RelErr Density",0.993851829080848,TRUE,5.3
+"C","NSCLC","Splatter","C6: RelErr Modularity",0.0473616559770238,TRUE,5.3
+"C","NSCLC","Splatter","C7: RelErr Degree",0.993851829080848,TRUE,5.3
+"C","NSCLC","Splatter","C8: RelErr Clustering",0.548363042397557,TRUE,5.3
+"D","NSCLC","Splatter","D1: ISE mean",0.597761651677975,TRUE,5.3
+"D","NSCLC","Splatter","D1: ISE SD",0.000368309323657998,TRUE,5.3
+"D","NSCLC","Splatter","D1: ISE CV",0.000616147460487165,TRUE,5.3
+"D","NSCLC","Splatter","D2: KS mean",0.135066666666667,TRUE,5.3
+"D","NSCLC","Splatter","D2: KS SD",0.000210818510677886,TRUE,5.3
+"E","NSCLC","Splatter","E1: ROC AUC",NA,FALSE,5.3
+"E","NSCLC","Splatter","E1: PR AUC",NA,FALSE,5.3
+"E","NSCLC","Splatter","E1: Precision",NA,FALSE,5.3
+"E","NSCLC","Splatter","E1: Recall",NA,FALSE,5.3
+"E","NSCLC","Splatter","E1: F1",NA,FALSE,5.3
+"E","NSCLC","Splatter","E2: Jaccard",NA,FALSE,5.3
+"A","NSCLC","SimBU","A1: MV ISE",2.00004578957456,TRUE,5.4
+"A","NSCLC","SimBU","A2: logCPM KS",0.09,TRUE,5.4
+"A","NSCLC","SimBU","A3: LibSize KS",0.48,TRUE,5.4
+"A","NSCLC","SimBU","A4: Zeros/gene KS",0.394,TRUE,5.4
+"A","NSCLC","SimBU","A5: Zeros/sample KS",1,TRUE,5.4
+"A","NSCLC","SimBU","A6: BCV KS",1,TRUE,5.4
+"B","NSCLC","SimBU","B1: GG Frobenius",1124.10277683805,TRUE,5.4
+"B","NSCLC","SimBU","B2: SS Frobenius",4.98491007362424,TRUE,5.4
+"B","NSCLC","SimBU","B3: RV coefficient",0.999063131055019,FALSE,5.4
+"B","NSCLC","SimBU","B4: Procrustes M2",2.06804568866528,TRUE,5.4
+"B","NSCLC","SimBU","B5: PVE correlation",0.997290336777684,FALSE,5.4
+"C","NSCLC","SimBU","C1: Density (real)",0.0260761523046092,NA,5.4
+"C","NSCLC","SimBU","C1: Density (sim)",0.361258517034068,NA,5.4
+"C","NSCLC","SimBU","C2: Modularity (real)",0.300827186973665,NA,5.4
+"C","NSCLC","SimBU","C2: Modularity (sim)",0.174003971579037,NA,5.4
+"C","NSCLC","SimBU","C3: AvgDegree (real)",13.012,NA,5.4
+"C","NSCLC","SimBU","C3: AvgDegree (sim)",180.268,NA,5.4
+"C","NSCLC","SimBU","C4: Clustering (real)",0.726523802971932,NA,5.4
+"C","NSCLC","SimBU","C4: Clustering (sim)",0.777571331192002,NA,5.4
+"C","NSCLC","SimBU","C5: RelErr Density",12.8539809406702,TRUE,5.4
+"C","NSCLC","SimBU","C6: RelErr Modularity",0.421581628543866,TRUE,5.4
+"C","NSCLC","SimBU","C7: RelErr Degree",12.8539809406701,TRUE,5.4
+"C","NSCLC","SimBU","C8: RelErr Clustering",0.0702627057933327,TRUE,5.4
+"D","NSCLC","SimBU","D1: ISE mean",2.00004578957456,TRUE,5.4
+"D","NSCLC","SimBU","D1: ISE SD",0,TRUE,5.4
+"D","NSCLC","SimBU","D1: ISE CV",0,TRUE,5.4
+"D","NSCLC","SimBU","D2: KS mean",0.09,TRUE,5.4
+"D","NSCLC","SimBU","D2: KS SD",0,TRUE,5.4
+"E","NSCLC","SimBU","E1: ROC AUC",NA,FALSE,5.4
+"E","NSCLC","SimBU","E1: PR AUC",NA,FALSE,5.4
+"E","NSCLC","SimBU","E1: Precision",NA,FALSE,5.4
+"E","NSCLC","SimBU","E1: Recall",NA,FALSE,5.4
+"E","NSCLC","SimBU","E1: F1",NA,FALSE,5.4
+"E","NSCLC","SimBU","E2: Jaccard",NA,FALSE,5.4
+"A","BRCA","compcodeR","A1: MV ISE",229.139755059281,TRUE,23.8
+"A","BRCA","compcodeR","A2: logCPM KS",0.41,TRUE,23.8
+"A","BRCA","compcodeR","A3: LibSize KS",0.26,TRUE,23.8
+"A","BRCA","compcodeR","A4: Zeros/gene KS",0.92,TRUE,23.8
+"A","BRCA","compcodeR","A5: Zeros/sample KS",0.995,TRUE,23.8
+"A","BRCA","compcodeR","A6: BCV KS",0.961666666666667,TRUE,23.8
+"B","BRCA","compcodeR","B1: GG Frobenius",611.372874920714,TRUE,23.8
+"B","BRCA","compcodeR","B2: SS Frobenius",108.756219216935,TRUE,23.8
+"B","BRCA","compcodeR","B3: RV coefficient",0.905970653875071,FALSE,23.8
+"B","BRCA","compcodeR","B4: Procrustes M2",0.9262824223426,TRUE,23.8
+"B","BRCA","compcodeR","B5: PVE correlation",0.874240906693825,FALSE,23.8
+"C","BRCA","compcodeR","C1: Density (real)",0.00109018036072144,NA,23.8
+"C","BRCA","compcodeR","C1: Density (sim)",4.80961923847695e-05,NA,23.8
+"C","BRCA","compcodeR","C2: Modularity (real)",0.726400302768166,NA,23.8
+"C","BRCA","compcodeR","C2: Modularity (sim)",0,NA,23.8
+"C","BRCA","compcodeR","C3: AvgDegree (real)",0.544,NA,23.8
+"C","BRCA","compcodeR","C3: AvgDegree (sim)",0.024,NA,23.8
+"C","BRCA","compcodeR","C4: Clustering (real)",0.793572311495674,NA,23.8
+"C","BRCA","compcodeR","C4: Clustering (sim)",1,NA,23.8
+"C","BRCA","compcodeR","C5: RelErr Density",0.955882352941177,TRUE,23.8
+"C","BRCA","compcodeR","C6: RelErr Modularity",1,TRUE,23.8
+"C","BRCA","compcodeR","C7: RelErr Degree",0.955882352941176,TRUE,23.8
+"C","BRCA","compcodeR","C8: RelErr Clustering",0.2601246105919,TRUE,23.8
+"D","BRCA","compcodeR","D1: ISE mean",229.139755059281,TRUE,23.8
+"D","BRCA","compcodeR","D1: ISE SD",0,TRUE,23.8
+"D","BRCA","compcodeR","D1: ISE CV",0,TRUE,23.8
+"D","BRCA","compcodeR","D2: KS mean",0.41,TRUE,23.8
+"D","BRCA","compcodeR","D2: KS SD",0,TRUE,23.8
+"E","BRCA","compcodeR","E1: ROC AUC",0.536046929039032,FALSE,23.8
+"E","BRCA","compcodeR","E1: PR AUC",0.0946329612922051,FALSE,23.8
+"E","BRCA","compcodeR","E1: Precision",0.174193548387097,FALSE,23.8
+"E","BRCA","compcodeR","E1: Recall",0.146739130434783,FALSE,23.8
+"E","BRCA","compcodeR","E1: F1",0.15929203539823,FALSE,23.8
+"E","BRCA","compcodeR","E2: Jaccard",0.0865384615384615,FALSE,23.8
+"A","BRCA","powsimR","A1: MV ISE",66.6932374851019,TRUE,92.9
+"A","BRCA","powsimR","A2: logCPM KS",0.751583861287096,TRUE,92.9
+"A","BRCA","powsimR","A3: LibSize KS",0.855,TRUE,92.9
+"A","BRCA","powsimR","A4: Zeros/gene KS",0.572857619206402,TRUE,92.9
+"A","BRCA","powsimR","A5: Zeros/sample KS",0.99,TRUE,92.9
+"A","BRCA","powsimR","A6: BCV KS",0.771257085695232,TRUE,92.9
+"B","BRCA","powsimR","B1: GG Frobenius",607.799577754203,TRUE,92.9
+"B","BRCA","powsimR","B2: SS Frobenius",48.0654022320388,TRUE,92.9
+"B","BRCA","powsimR","B3: RV coefficient",0.910104932639927,FALSE,92.9
+"B","BRCA","powsimR","B4: Procrustes M2",1.1954685036956,TRUE,92.9
+"B","BRCA","powsimR","B5: PVE correlation",0.884493099897218,FALSE,92.9
+"C","BRCA","powsimR","C1: Density (real)",0.00109018036072144,NA,92.9
+"C","BRCA","powsimR","C1: Density (sim)",0,NA,92.9
+"C","BRCA","powsimR","C2: Modularity (real)",0.726400302768166,NA,92.9
+"C","BRCA","powsimR","C2: Modularity (sim)",NA,NA,92.9
+"C","BRCA","powsimR","C3: AvgDegree (real)",0.544,NA,92.9
+"C","BRCA","powsimR","C3: AvgDegree (sim)",0,NA,92.9
+"C","BRCA","powsimR","C4: Clustering (real)",0.793572311495674,NA,92.9
+"C","BRCA","powsimR","C4: Clustering (sim)",NA,NA,92.9
+"C","BRCA","powsimR","C5: RelErr Density",1,TRUE,92.9
+"C","BRCA","powsimR","C6: RelErr Modularity",NA,TRUE,92.9
+"C","BRCA","powsimR","C7: RelErr Degree",1,TRUE,92.9
+"C","BRCA","powsimR","C8: RelErr Clustering",NA,TRUE,92.9
+"D","BRCA","powsimR","D1: ISE mean",66.6932374851019,TRUE,92.9
+"D","BRCA","powsimR","D1: ISE SD",0,TRUE,92.9
+"D","BRCA","powsimR","D1: ISE CV",0,TRUE,92.9
+"D","BRCA","powsimR","D2: KS mean",0.751583861287096,TRUE,92.9
+"D","BRCA","powsimR","D2: KS SD",0,TRUE,92.9
+"E","BRCA","powsimR","E1: ROC AUC",0.478071665765696,FALSE,92.9
+"E","BRCA","powsimR","E1: PR AUC",0.0590622755249561,FALSE,92.9
+"E","BRCA","powsimR","E1: Precision",0.0335570469798658,FALSE,92.9
+"E","BRCA","powsimR","E1: Recall",0.0271739130434783,FALSE,92.9
+"E","BRCA","powsimR","E1: F1",0.03003003003003,FALSE,92.9
+"E","BRCA","powsimR","E2: Jaccard",0.0152439024390244,FALSE,92.9
+"A","BRCA","SimSeq","A1: MV ISE",23.2838205400568,TRUE,6.9
+"A","BRCA","SimSeq","A2: logCPM KS",0.0883333333333333,TRUE,6.9
+"A","BRCA","SimSeq","A3: LibSize KS",0.6,TRUE,6.9
+"A","BRCA","SimSeq","A4: Zeros/gene KS",0.132333333333333,TRUE,6.9
+"A","BRCA","SimSeq","A5: Zeros/sample KS",0.383333333333333,TRUE,6.9
+"A","BRCA","SimSeq","A6: BCV KS",0.302333333333333,TRUE,6.9
+"B","BRCA","SimSeq","B1: GG Frobenius",842.206284075621,TRUE,6.9
+"B","BRCA","SimSeq","B2: SS Frobenius",12.9166793860519,TRUE,6.9
+"B","BRCA","SimSeq","B3: RV coefficient",0.915053982870661,FALSE,6.9
+"B","BRCA","SimSeq","B4: Procrustes M2",2.15132393561414,TRUE,6.9
+"B","BRCA","SimSeq","B5: PVE correlation",0.847310637320857,FALSE,6.9
+"C","BRCA","SimSeq","C1: Density (real)",0.000657314629258517,NA,6.9
+"C","BRCA","SimSeq","C1: Density (sim)",0.0161122244488978,NA,6.9
+"C","BRCA","SimSeq","C2: Modularity (real)",0.750446162998215,NA,6.9
+"C","BRCA","SimSeq","C2: Modularity (sim)",0.160501101457885,NA,6.9
+"C","BRCA","SimSeq","C3: AvgDegree (real)",0.328,NA,6.9
+"C","BRCA","SimSeq","C3: AvgDegree (sim)",8.04,NA,6.9
+"C","BRCA","SimSeq","C4: Clustering (real)",0.983050847457627,NA,6.9
+"C","BRCA","SimSeq","C4: Clustering (sim)",0.718849935445427,NA,6.9
+"C","BRCA","SimSeq","C5: RelErr Density",23.5121951219512,TRUE,6.9
+"C","BRCA","SimSeq","C6: RelErr Modularity",0.786125761751325,TRUE,6.9
+"C","BRCA","SimSeq","C7: RelErr Degree",23.5121951219512,TRUE,6.9
+"C","BRCA","SimSeq","C8: RelErr Clustering",0.268756100150342,TRUE,6.9
+"D","BRCA","SimSeq","D1: ISE mean",23.2838205400568,TRUE,6.9
+"D","BRCA","SimSeq","D1: ISE SD",0,TRUE,6.9
+"D","BRCA","SimSeq","D1: ISE CV",0,TRUE,6.9
+"D","BRCA","SimSeq","D2: KS mean",0.0883333333333333,TRUE,6.9
+"D","BRCA","SimSeq","D2: KS SD",0,TRUE,6.9
+"E","BRCA","SimSeq","E1: ROC AUC",NA,FALSE,6.9
+"E","BRCA","SimSeq","E1: PR AUC",NA,FALSE,6.9
+"E","BRCA","SimSeq","E1: Precision",NA,FALSE,6.9
+"E","BRCA","SimSeq","E1: Recall",NA,FALSE,6.9
+"E","BRCA","SimSeq","E1: F1",NA,FALSE,6.9
+"E","BRCA","SimSeq","E2: Jaccard",NA,FALSE,6.9
+"A","BRCA","seqgendiff","A1: MV ISE",0.0647756019037603,TRUE,82.2
+"A","BRCA","seqgendiff","A2: logCPM KS",0.009,TRUE,82.2
+"A","BRCA","seqgendiff","A3: LibSize KS",0.035,TRUE,82.2
+"A","BRCA","seqgendiff","A4: Zeros/gene KS",0.00266666666666667,TRUE,82.2
+"A","BRCA","seqgendiff","A5: Zeros/sample KS",0.015,TRUE,82.2
+"A","BRCA","seqgendiff","A6: BCV KS",0.013,TRUE,82.2
+"B","BRCA","seqgendiff","B1: GG Frobenius",42.1263062282413,TRUE,82.2
+"B","BRCA","seqgendiff","B2: SS Frobenius",44.1880963158868,TRUE,82.2
+"B","BRCA","seqgendiff","B3: RV coefficient",0.830934188696195,FALSE,82.2
+"B","BRCA","seqgendiff","B4: Procrustes M2",1.94663959177264,TRUE,82.2
+"B","BRCA","seqgendiff","B5: PVE correlation",0.999979235313443,FALSE,82.2
+"C","BRCA","seqgendiff","C1: Density (real)",0.00109018036072144,NA,82.2
+"C","BRCA","seqgendiff","C1: Density (sim)",0.0011623246492986,NA,82.2
+"C","BRCA","seqgendiff","C2: Modularity (real)",0.726400302768166,NA,82.2
+"C","BRCA","seqgendiff","C2: Modularity (sim)",0.68321046373365,NA,82.2
+"C","BRCA","seqgendiff","C3: AvgDegree (real)",0.544,NA,82.2
+"C","BRCA","seqgendiff","C3: AvgDegree (sim)",0.58,NA,82.2
+"C","BRCA","seqgendiff","C4: Clustering (real)",0.793572311495674,NA,82.2
+"C","BRCA","seqgendiff","C4: Clustering (sim)",0.78622816032888,NA,82.2
+"C","BRCA","seqgendiff","C5: RelErr Density",0.066176470588235,TRUE,82.2
+"C","BRCA","seqgendiff","C6: RelErr Modularity",0.0594573527432846,TRUE,82.2
+"C","BRCA","seqgendiff","C7: RelErr Degree",0.0661764705882351,TRUE,82.2
+"C","BRCA","seqgendiff","C8: RelErr Clustering",0.00925454562918419,TRUE,82.2
+"D","BRCA","seqgendiff","D1: ISE mean",0.0647756019037603,TRUE,82.2
+"D","BRCA","seqgendiff","D1: ISE SD",0,TRUE,82.2
+"D","BRCA","seqgendiff","D1: ISE CV",0,TRUE,82.2
+"D","BRCA","seqgendiff","D2: KS mean",0.009,TRUE,82.2
+"D","BRCA","seqgendiff","D2: KS SD",0,TRUE,82.2
+"E","BRCA","seqgendiff","E1: ROC AUC",0.453526432806325,FALSE,82.2
+"E","BRCA","seqgendiff","E1: PR AUC",0.0602004189813901,FALSE,82.2
+"E","BRCA","seqgendiff","E1: Precision",0.0432098765432099,FALSE,82.2
+"E","BRCA","seqgendiff","E1: Recall",0.114130434782609,FALSE,82.2
+"E","BRCA","seqgendiff","E1: F1",0.0626865671641791,FALSE,82.2
+"E","BRCA","seqgendiff","E2: Jaccard",0.0323574730354391,FALSE,82.2
+"A","BRCA","SPsimSeq","A1: MV ISE",95.4177817383058,TRUE,30.1
+"A","BRCA","SPsimSeq","A2: logCPM KS",0.562333333333333,TRUE,30.1
+"A","BRCA","SPsimSeq","A3: LibSize KS",0.425,TRUE,30.1
+"A","BRCA","SPsimSeq","A4: Zeros/gene KS",0.967333333333333,TRUE,30.1
+"A","BRCA","SPsimSeq","A5: Zeros/sample KS",0.995,TRUE,30.1
+"A","BRCA","SPsimSeq","A6: BCV KS",0.733333333333333,TRUE,30.1
+"B","BRCA","SPsimSeq","B1: GG Frobenius",697.137819630898,TRUE,30.1
+"B","BRCA","SPsimSeq","B2: SS Frobenius",41.9864112541035,TRUE,30.1
+"B","BRCA","SPsimSeq","B3: RV coefficient",0.890582920964964,FALSE,30.1
+"B","BRCA","SPsimSeq","B4: Procrustes M2",1.85614808737311,TRUE,30.1
+"B","BRCA","SPsimSeq","B5: PVE correlation",0.908111526660332,FALSE,30.1
+"C","BRCA","SPsimSeq","C1: Density (real)",0.00109018036072144,NA,30.1
+"C","BRCA","SPsimSeq","C1: Density (sim)",0.00699799599198397,NA,30.1
+"C","BRCA","SPsimSeq","C2: Modularity (real)",0.726400302768166,NA,30.1
+"C","BRCA","SPsimSeq","C2: Modularity (sim)",0.713467142701564,NA,30.1
+"C","BRCA","SPsimSeq","C3: AvgDegree (real)",0.544,NA,30.1
+"C","BRCA","SPsimSeq","C3: AvgDegree (sim)",3.492,NA,30.1
+"C","BRCA","SPsimSeq","C4: Clustering (real)",0.793572311495674,NA,30.1
+"C","BRCA","SPsimSeq","C4: Clustering (sim)",0.789449076599392,NA,30.1
+"C","BRCA","SPsimSeq","C5: RelErr Density",5.41911764705882,TRUE,30.1
+"C","BRCA","SPsimSeq","C6: RelErr Modularity",0.0178044530231013,TRUE,30.1
+"C","BRCA","SPsimSeq","C7: RelErr Degree",5.41911764705882,TRUE,30.1
+"C","BRCA","SPsimSeq","C8: RelErr Clustering",0.00519578976805555,TRUE,30.1
+"D","BRCA","SPsimSeq","D1: ISE mean",95.4177817383058,TRUE,30.1
+"D","BRCA","SPsimSeq","D1: ISE SD",0,TRUE,30.1
+"D","BRCA","SPsimSeq","D1: ISE CV",0,TRUE,30.1
+"D","BRCA","SPsimSeq","D2: KS mean",0.562333333333333,TRUE,30.1
+"D","BRCA","SPsimSeq","D2: KS SD",0,TRUE,30.1
+"E","BRCA","SPsimSeq","E1: ROC AUC",0.550293933732707,FALSE,30.1
+"E","BRCA","SPsimSeq","E1: PR AUC",0.0873784562861896,FALSE,30.1
+"E","BRCA","SPsimSeq","E1: Precision",0.0864197530864197,FALSE,30.1
+"E","BRCA","SPsimSeq","E1: Recall",0.304347826086957,FALSE,30.1
+"E","BRCA","SPsimSeq","E1: F1",0.134615384615385,FALSE,30.1
+"E","BRCA","SPsimSeq","E2: Jaccard",0.0721649484536082,FALSE,30.1
+"A","BRCA","Splatter","A1: MV ISE",15.8093574204148,TRUE,27.5
+"A","BRCA","Splatter","A2: logCPM KS",0.251333333333333,TRUE,27.5
+"A","BRCA","Splatter","A3: LibSize KS",0.125,TRUE,27.5
+"A","BRCA","Splatter","A4: Zeros/gene KS",0.48,TRUE,27.5
+"A","BRCA","Splatter","A5: Zeros/sample KS",0.795,TRUE,27.5
+"A","BRCA","Splatter","A6: BCV KS",0.502666666666667,TRUE,27.5
+"B","BRCA","Splatter","B1: GG Frobenius",605.535738944853,TRUE,27.5
+"B","BRCA","Splatter","B2: SS Frobenius",45.4436610862924,TRUE,27.5
+"B","BRCA","Splatter","B3: RV coefficient",0.90933603322747,FALSE,27.5
+"B","BRCA","Splatter","B4: Procrustes M2",1.21822936384346,TRUE,27.5
+"B","BRCA","Splatter","B5: PVE correlation",0.994384025453699,FALSE,27.5
+"C","BRCA","Splatter","C1: Density (real)",0.00109018036072144,NA,27.5
+"C","BRCA","Splatter","C1: Density (sim)",0,NA,27.5
+"C","BRCA","Splatter","C2: Modularity (real)",0.726400302768166,NA,27.5
+"C","BRCA","Splatter","C2: Modularity (sim)",NA,NA,27.5
+"C","BRCA","Splatter","C3: AvgDegree (real)",0.544,NA,27.5
+"C","BRCA","Splatter","C3: AvgDegree (sim)",0,NA,27.5
+"C","BRCA","Splatter","C4: Clustering (real)",0.793572311495674,NA,27.5
+"C","BRCA","Splatter","C4: Clustering (sim)",NA,NA,27.5
+"C","BRCA","Splatter","C5: RelErr Density",1,TRUE,27.5
+"C","BRCA","Splatter","C6: RelErr Modularity",NA,TRUE,27.5
+"C","BRCA","Splatter","C7: RelErr Degree",1,TRUE,27.5
+"C","BRCA","Splatter","C8: RelErr Clustering",NA,TRUE,27.5
+"D","BRCA","Splatter","D1: ISE mean",15.8092835868496,TRUE,27.5
+"D","BRCA","Splatter","D1: ISE SD",0.000838538983438889,TRUE,27.5
+"D","BRCA","Splatter","D1: ISE CV",5.30409223689553e-05,TRUE,27.5
+"D","BRCA","Splatter","D2: KS mean",0.251333333333333,TRUE,27.5
+"D","BRCA","Splatter","D2: KS SD",0,TRUE,27.5
+"E","BRCA","Splatter","E1: ROC AUC",0.467428938673419,FALSE,27.5
+"E","BRCA","Splatter","E1: PR AUC",0.0615341119298341,FALSE,27.5
+"E","BRCA","Splatter","E1: Precision",0,FALSE,27.5
+"E","BRCA","Splatter","E1: Recall",0,FALSE,27.5
+"E","BRCA","Splatter","E1: F1",0,FALSE,27.5
+"E","BRCA","Splatter","E2: Jaccard",0,FALSE,27.5
+"A","BRCA","SimBU","A1: MV ISE",257.585426531159,TRUE,21.2
+"A","BRCA","SimBU","A2: logCPM KS",0.672333333333333,TRUE,21.2
+"A","BRCA","SimBU","A3: LibSize KS",0.315,TRUE,21.2
+"A","BRCA","SimBU","A4: Zeros/gene KS",0.994333333333333,TRUE,21.2
+"A","BRCA","SimBU","A5: Zeros/sample KS",1,TRUE,21.2
+"A","BRCA","SimBU","A6: BCV KS",0.987,TRUE,21.2
+"B","BRCA","SimBU","B1: GG Frobenius",1119.53858205165,TRUE,21.2
+"B","BRCA","SimBU","B2: SS Frobenius",115.820837920482,TRUE,21.2
+"B","BRCA","SimBU","B3: RV coefficient",0.904333498153138,FALSE,21.2
+"B","BRCA","SimBU","B4: Procrustes M2",2.61900914073626,TRUE,21.2
+"B","BRCA","SimBU","B5: PVE correlation",0.87719158073293,FALSE,21.2
+"C","BRCA","SimBU","C1: Density (real)",0.00109018036072144,NA,21.2
+"C","BRCA","SimBU","C1: Density (sim)",0.0141723446893788,NA,21.2
+"C","BRCA","SimBU","C2: Modularity (real)",0.726400302768166,NA,21.2
+"C","BRCA","SimBU","C2: Modularity (sim)",0.559650351395344,NA,21.2
+"C","BRCA","SimBU","C3: AvgDegree (real)",0.544,NA,21.2
+"C","BRCA","SimBU","C3: AvgDegree (sim)",7.072,NA,21.2
+"C","BRCA","SimBU","C4: Clustering (real)",0.793572311495674,NA,21.2
+"C","BRCA","SimBU","C4: Clustering (sim)",0.929801743532058,NA,21.2
+"C","BRCA","SimBU","C5: RelErr Density",12,TRUE,21.2
+"C","BRCA","SimBU","C6: RelErr Modularity",0.229556555438333,TRUE,21.2
+"C","BRCA","SimBU","C7: RelErr Degree",12,TRUE,21.2
+"C","BRCA","SimBU","C8: RelErr Clustering",0.171666059996005,TRUE,21.2
+"D","BRCA","SimBU","D1: ISE mean",257.585426531159,TRUE,21.2
+"D","BRCA","SimBU","D1: ISE SD",0,TRUE,21.2
+"D","BRCA","SimBU","D1: ISE CV",0,TRUE,21.2
+"D","BRCA","SimBU","D2: KS mean",0.672333333333333,TRUE,21.2
+"D","BRCA","SimBU","D2: KS SD",0,TRUE,21.2
+"E","BRCA","SimBU","E1: ROC AUC",0.500177556818182,FALSE,21.2
+"E","BRCA","SimBU","E1: PR AUC",0.0639044536584659,FALSE,21.2
+"E","BRCA","SimBU","E1: Precision",0,FALSE,21.2
+"E","BRCA","SimBU","E1: Recall",0,FALSE,21.2
+"E","BRCA","SimBU","E1: F1",0,FALSE,21.2
+"E","BRCA","SimBU","E2: Jaccard",0,FALSE,21.2
+"A","AD","compcodeR","A1: MV ISE",337.204342490826,TRUE,18.5
+"A","AD","compcodeR","A2: logCPM KS",0.501,TRUE,18.5
+"A","AD","compcodeR","A3: LibSize KS",0.35,TRUE,18.5
+"A","AD","compcodeR","A4: Zeros/gene KS",0.958666666666667,TRUE,18.5
+"A","AD","compcodeR","A5: Zeros/sample KS",1,TRUE,18.5
+"A","AD","compcodeR","A6: BCV KS",0.975666666666667,TRUE,18.5
+"B","AD","compcodeR","B1: GG Frobenius",500.349324585708,TRUE,18.5
+"B","AD","compcodeR","B2: SS Frobenius",63.8555505673031,TRUE,18.5
+"B","AD","compcodeR","B3: RV coefficient",0.956614728752871,FALSE,18.5
+"B","AD","compcodeR","B4: Procrustes M2",1.40596848415425,TRUE,18.5
+"B","AD","compcodeR","B5: PVE correlation",0.906351224908119,FALSE,18.5
+"C","AD","compcodeR","C1: Density (real)",0.00239679358717435,NA,18.5
+"C","AD","compcodeR","C1: Density (sim)",0,NA,18.5
+"C","AD","compcodeR","C2: Modularity (real)",0.0167559646983814,NA,18.5
+"C","AD","compcodeR","C2: Modularity (sim)",NA,NA,18.5
+"C","AD","compcodeR","C3: AvgDegree (real)",1.196,NA,18.5
+"C","AD","compcodeR","C3: AvgDegree (sim)",0,NA,18.5
+"C","AD","compcodeR","C4: Clustering (real)",0.922971741112124,NA,18.5
+"C","AD","compcodeR","C4: Clustering (sim)",NA,NA,18.5
+"C","AD","compcodeR","C5: RelErr Density",1,TRUE,18.5
+"C","AD","compcodeR","C6: RelErr Modularity",NA,TRUE,18.5
+"C","AD","compcodeR","C7: RelErr Degree",1,TRUE,18.5
+"C","AD","compcodeR","C8: RelErr Clustering",NA,TRUE,18.5
+"D","AD","compcodeR","D1: ISE mean",337.204342490826,TRUE,18.5
+"D","AD","compcodeR","D1: ISE SD",0,TRUE,18.5
+"D","AD","compcodeR","D1: ISE CV",0,TRUE,18.5
+"D","AD","compcodeR","D2: KS mean",0.501,TRUE,18.5
+"D","AD","compcodeR","D2: KS SD",0,TRUE,18.5
+"E","AD","compcodeR","E1: ROC AUC",0.560990643274854,FALSE,18.5
+"E","AD","compcodeR","E1: PR AUC",0.0759984377097975,FALSE,18.5
+"E","AD","compcodeR","E1: Precision",0.146853146853147,FALSE,18.5
+"E","AD","compcodeR","E1: Recall",0.14,FALSE,18.5
+"E","AD","compcodeR","E1: F1",0.143344709897611,FALSE,18.5
+"E","AD","compcodeR","E2: Jaccard",0.0772058823529412,FALSE,18.5
+"A","AD","powsimR","A1: MV ISE",141.377668236858,TRUE,67.7
+"A","AD","powsimR","A2: logCPM KS",0.631333333333333,TRUE,67.7
+"A","AD","powsimR","A3: LibSize KS",0.52,TRUE,67.7
+"A","AD","powsimR","A4: Zeros/gene KS",0.239,TRUE,67.7
+"A","AD","powsimR","A5: Zeros/sample KS",0.286666666666667,TRUE,67.7
+"A","AD","powsimR","A6: BCV KS",0.317666666666667,TRUE,67.7
+"B","AD","powsimR","B1: GG Frobenius",463.638691735511,TRUE,67.7
+"B","AD","powsimR","B2: SS Frobenius",13.7254752646761,TRUE,67.7
+"B","AD","powsimR","B3: RV coefficient",0.860402196820352,FALSE,67.7
+"B","AD","powsimR","B4: Procrustes M2",1.43125574953428,TRUE,67.7
+"B","AD","powsimR","B5: PVE correlation",0.887258483995502,FALSE,67.7
+"C","AD","powsimR","C1: Density (real)",0.00240480961923848,NA,67.7
+"C","AD","powsimR","C1: Density (sim)",0,NA,67.7
+"C","AD","powsimR","C2: Modularity (real)",0.0156,NA,67.7
+"C","AD","powsimR","C2: Modularity (sim)",NA,NA,67.7
+"C","AD","powsimR","C3: AvgDegree (real)",1.2,NA,67.7
+"C","AD","powsimR","C3: AvgDegree (sim)",0,NA,67.7
+"C","AD","powsimR","C4: Clustering (real)",0.930222020842773,NA,67.7
+"C","AD","powsimR","C4: Clustering (sim)",NA,NA,67.7
+"C","AD","powsimR","C5: RelErr Density",1,TRUE,67.7
+"C","AD","powsimR","C6: RelErr Modularity",NA,TRUE,67.7
+"C","AD","powsimR","C7: RelErr Degree",1,TRUE,67.7
+"C","AD","powsimR","C8: RelErr Clustering",NA,TRUE,67.7
+"D","AD","powsimR","D1: ISE mean",141.377668236858,TRUE,67.7
+"D","AD","powsimR","D1: ISE SD",0,TRUE,67.7
+"D","AD","powsimR","D1: ISE CV",0,TRUE,67.7
+"D","AD","powsimR","D2: KS mean",0.631333333333333,TRUE,67.7
+"D","AD","powsimR","D2: KS SD",0,TRUE,67.7
+"E","AD","powsimR","E1: ROC AUC",0.503585964912281,FALSE,67.7
+"E","AD","powsimR","E1: PR AUC",0.0576209541790696,FALSE,67.7
+"E","AD","powsimR","E1: Precision",0.0677966101694915,FALSE,67.7
+"E","AD","powsimR","E1: Recall",0.133333333333333,FALSE,67.7
+"E","AD","powsimR","E1: F1",0.0898876404494382,FALSE,67.7
+"E","AD","powsimR","E2: Jaccard",0.0470588235294118,FALSE,67.7
+"A","AD","SimSeq","A1: MV ISE",2.76756531618014,TRUE,4.7
+"A","AD","SimSeq","A2: logCPM KS",0.0583333333333333,TRUE,4.7
+"A","AD","SimSeq","A3: LibSize KS",0.0952380952380952,TRUE,4.7
+"A","AD","SimSeq","A4: Zeros/gene KS",0.0476666666666667,TRUE,4.7
+"A","AD","SimSeq","A5: Zeros/sample KS",0.119047619047619,TRUE,4.7
+"A","AD","SimSeq","A6: BCV KS",0.119,TRUE,4.7
+"B","AD","SimSeq","B1: GG Frobenius",426.809965810942,TRUE,4.7
+"B","AD","SimSeq","B2: SS Frobenius",5.33436139953972,TRUE,4.7
+"B","AD","SimSeq","B3: RV coefficient",0.927231463543896,FALSE,4.7
+"B","AD","SimSeq","B4: Procrustes M2",1.91194111317006,TRUE,4.7
+"B","AD","SimSeq","B5: PVE correlation",0.996180542668513,FALSE,4.7
+"C","AD","SimSeq","C1: Density (real)",0.00321442885771543,NA,4.7
+"C","AD","SimSeq","C1: Density (sim)",0.0025811623246493,NA,4.7
+"C","AD","SimSeq","C2: Modularity (real)",0.0591227666494611,NA,4.7
+"C","AD","SimSeq","C2: Modularity (sim)",0.0821389992670036,NA,4.7
+"C","AD","SimSeq","C3: AvgDegree (real)",1.604,NA,4.7
+"C","AD","SimSeq","C3: AvgDegree (sim)",1.288,NA,4.7
+"C","AD","SimSeq","C4: Clustering (real)",0.861935746238308,NA,4.7
+"C","AD","SimSeq","C4: Clustering (sim)",0.843439435402564,NA,4.7
+"C","AD","SimSeq","C5: RelErr Density",0.197007481296758,TRUE,4.7
+"C","AD","SimSeq","C6: RelErr Modularity",0.389295594944088,TRUE,4.7
+"C","AD","SimSeq","C7: RelErr Degree",0.197007481296758,TRUE,4.7
+"C","AD","SimSeq","C8: RelErr Clustering",0.0214590367280471,TRUE,4.7
+"D","AD","SimSeq","D1: ISE mean",2.76756531618014,TRUE,4.7
+"D","AD","SimSeq","D1: ISE SD",0,TRUE,4.7
+"D","AD","SimSeq","D1: ISE CV",0,TRUE,4.7
+"D","AD","SimSeq","D2: KS mean",0.0583333333333333,TRUE,4.7
+"D","AD","SimSeq","D2: KS SD",0,TRUE,4.7
+"E","AD","SimSeq","E1: ROC AUC",NA,FALSE,4.7
+"E","AD","SimSeq","E1: PR AUC",NA,FALSE,4.7
+"E","AD","SimSeq","E1: Precision",NA,FALSE,4.7
+"E","AD","SimSeq","E1: Recall",NA,FALSE,4.7
+"E","AD","SimSeq","E1: F1",NA,FALSE,4.7
+"E","AD","SimSeq","E2: Jaccard",NA,FALSE,4.7
+"A","AD","seqgendiff","A1: MV ISE",0.251444333014527,TRUE,45.7
+"A","AD","seqgendiff","A2: logCPM KS",0.0113333333333333,TRUE,45.7
+"A","AD","seqgendiff","A3: LibSize KS",0.0533333333333333,TRUE,45.7
+"A","AD","seqgendiff","A4: Zeros/gene KS",0.004,TRUE,45.7
+"A","AD","seqgendiff","A5: Zeros/sample KS",0.02,TRUE,45.7
+"A","AD","seqgendiff","A6: BCV KS",0.0216666666666667,TRUE,45.7
+"B","AD","seqgendiff","B1: GG Frobenius",50.4526481177269,TRUE,45.7
+"B","AD","seqgendiff","B2: SS Frobenius",18.5112568368066,TRUE,45.7
+"B","AD","seqgendiff","B3: RV coefficient",0.918932699282376,FALSE,45.7
+"B","AD","seqgendiff","B4: Procrustes M2",1.88180981674531,TRUE,45.7
+"B","AD","seqgendiff","B5: PVE correlation",0.999514091070616,FALSE,45.7
+"C","AD","seqgendiff","C1: Density (real)",0.00240480961923848,NA,45.7
+"C","AD","seqgendiff","C1: Density (sim)",0.00240480961923848,NA,45.7
+"C","AD","seqgendiff","C2: Modularity (real)",0.0152833333333333,NA,45.7
+"C","AD","seqgendiff","C2: Modularity (sim)",0.0152833333333333,NA,45.7
+"C","AD","seqgendiff","C3: AvgDegree (real)",1.2,NA,45.7
+"C","AD","seqgendiff","C3: AvgDegree (sim)",1.2,NA,45.7
+"C","AD","seqgendiff","C4: Clustering (real)",0.930222020842773,NA,45.7
+"C","AD","seqgendiff","C4: Clustering (sim)",0.930909639462966,NA,45.7
+"C","AD","seqgendiff","C5: RelErr Density",0,TRUE,45.7
+"C","AD","seqgendiff","C6: RelErr Modularity",0,TRUE,45.7
+"C","AD","seqgendiff","C7: RelErr Degree",0,TRUE,45.7
+"C","AD","seqgendiff","C8: RelErr Clustering",0.000739198390046329,TRUE,45.7
+"D","AD","seqgendiff","D1: ISE mean",0.251444333014527,TRUE,45.7
+"D","AD","seqgendiff","D1: ISE SD",0,TRUE,45.7
+"D","AD","seqgendiff","D1: ISE CV",0,TRUE,45.7
+"D","AD","seqgendiff","D2: KS mean",0.0113333333333333,TRUE,45.7
+"D","AD","seqgendiff","D2: KS SD",0,TRUE,45.7
+"E","AD","seqgendiff","E1: ROC AUC",0.527741520467836,FALSE,45.7
+"E","AD","seqgendiff","E1: PR AUC",0.0683335925193116,FALSE,45.7
+"E","AD","seqgendiff","E1: Precision",0.101010101010101,FALSE,45.7
+"E","AD","seqgendiff","E1: Recall",0.0666666666666667,FALSE,45.7
+"E","AD","seqgendiff","E1: F1",0.0803212851405622,FALSE,45.7
+"E","AD","seqgendiff","E2: Jaccard",0.0418410041841004,FALSE,45.7
+"A","AD","SPsimSeq","A1: MV ISE",191.997781455299,TRUE,59.4
+"A","AD","SPsimSeq","A2: logCPM KS",0.103,TRUE,59.4
+"A","AD","SPsimSeq","A3: LibSize KS",0.226666666666667,TRUE,59.4
+"A","AD","SPsimSeq","A4: Zeros/gene KS",0.482666666666667,TRUE,59.4
+"A","AD","SPsimSeq","A5: Zeros/sample KS",0.506666666666667,TRUE,59.4
+"A","AD","SPsimSeq","A6: BCV KS",0.480666666666667,TRUE,59.4
+"B","AD","SPsimSeq","B1: GG Frobenius",538.34836927727,TRUE,59.4
+"B","AD","SPsimSeq","B2: SS Frobenius",18.383910964233,TRUE,59.4
+"B","AD","SPsimSeq","B3: RV coefficient",0.939410586330619,FALSE,59.4
+"B","AD","SPsimSeq","B4: Procrustes M2",1.94008101785895,TRUE,59.4
+"B","AD","SPsimSeq","B5: PVE correlation",0.992074482125415,FALSE,59.4
+"C","AD","SPsimSeq","C1: Density (real)",0.00240480961923848,NA,59.4
+"C","AD","SPsimSeq","C1: Density (sim)",0.00203607214428858,NA,59.4
+"C","AD","SPsimSeq","C2: Modularity (real)",0.0152833333333333,NA,59.4
+"C","AD","SPsimSeq","C2: Modularity (sim)",0.973246946493893,NA,59.4
+"C","AD","SPsimSeq","C3: AvgDegree (real)",1.2,NA,59.4
+"C","AD","SPsimSeq","C3: AvgDegree (sim)",1.016,NA,59.4
+"C","AD","SPsimSeq","C4: Clustering (real)",0.930222020842773,NA,59.4
+"C","AD","SPsimSeq","C4: Clustering (sim)",0.875331564986737,NA,59.4
+"C","AD","SPsimSeq","C5: RelErr Density",0.153333333333333,TRUE,59.4
+"C","AD","SPsimSeq","C6: RelErr Modularity",62.680280032316,TRUE,59.4
+"C","AD","SPsimSeq","C7: RelErr Degree",0.153333333333333,TRUE,59.4
+"C","AD","SPsimSeq","C8: RelErr Clustering",0.0590079084628692,TRUE,59.4
+"D","AD","SPsimSeq","D1: ISE mean",191.997781455299,TRUE,59.4
+"D","AD","SPsimSeq","D1: ISE SD",0,TRUE,59.4
+"D","AD","SPsimSeq","D1: ISE CV",0,TRUE,59.4
+"D","AD","SPsimSeq","D2: KS mean",0.103,TRUE,59.4
+"D","AD","SPsimSeq","D2: KS SD",0,TRUE,59.4
+"E","AD","SPsimSeq","E1: ROC AUC",0.495375438596491,FALSE,59.4
+"E","AD","SPsimSeq","E1: PR AUC",0.058854267572179,FALSE,59.4
+"E","AD","SPsimSeq","E1: Precision",0.222222222222222,FALSE,59.4
+"E","AD","SPsimSeq","E1: Recall",0.0133333333333333,FALSE,59.4
+"E","AD","SPsimSeq","E1: F1",0.0251572327044025,FALSE,59.4
+"E","AD","SPsimSeq","E2: Jaccard",0.0127388535031847,FALSE,59.4
+"A","AD","Splatter","A1: MV ISE",204.567920605756,TRUE,20
+"A","AD","Splatter","A2: logCPM KS",0.679333333333333,TRUE,20
+"A","AD","Splatter","A3: LibSize KS",0.1,TRUE,20
+"A","AD","Splatter","A4: Zeros/gene KS",0.958666666666667,TRUE,20
+"A","AD","Splatter","A5: Zeros/sample KS",0.986666666666667,TRUE,20
+"A","AD","Splatter","A6: BCV KS",0.994333333333333,TRUE,20
+"B","AD","Splatter","B1: GG Frobenius",483.122562918087,TRUE,20
+"B","AD","Splatter","B2: SS Frobenius",14.165512692501,TRUE,20
+"B","AD","Splatter","B3: RV coefficient",0.956794454821113,FALSE,20
+"B","AD","Splatter","B4: Procrustes M2",1.33534136104068,TRUE,20
+"B","AD","Splatter","B5: PVE correlation",0.999808012196528,FALSE,20
+"C","AD","Splatter","C1: Density (real)",0.00240480961923848,NA,20
+"C","AD","Splatter","C1: Density (sim)",0,NA,20
+"C","AD","Splatter","C2: Modularity (real)",0.0156,NA,20
+"C","AD","Splatter","C2: Modularity (sim)",NA,NA,20
+"C","AD","Splatter","C3: AvgDegree (real)",1.2,NA,20
+"C","AD","Splatter","C3: AvgDegree (sim)",0,NA,20
+"C","AD","Splatter","C4: Clustering (real)",0.930222020842773,NA,20
+"C","AD","Splatter","C4: Clustering (sim)",NA,NA,20
+"C","AD","Splatter","C5: RelErr Density",1,TRUE,20
+"C","AD","Splatter","C6: RelErr Modularity",NA,TRUE,20
+"C","AD","Splatter","C7: RelErr Degree",1,TRUE,20
+"C","AD","Splatter","C8: RelErr Clustering",NA,TRUE,20
+"D","AD","Splatter","D1: ISE mean",204.567920605756,TRUE,20
+"D","AD","Splatter","D1: ISE SD",0,TRUE,20
+"D","AD","Splatter","D1: ISE CV",0,TRUE,20
+"D","AD","Splatter","D2: KS mean",0.679333333333333,TRUE,20
+"D","AD","Splatter","D2: KS SD",0,TRUE,20
+"E","AD","Splatter","E1: ROC AUC",0.476129824561403,FALSE,20
+"E","AD","Splatter","E1: PR AUC",0.0490910294144162,FALSE,20
+"E","AD","Splatter","E1: Precision",0,FALSE,20
+"E","AD","Splatter","E1: Recall",0,FALSE,20
+"E","AD","Splatter","E1: F1",0,FALSE,20
+"E","AD","Splatter","E2: Jaccard",0,FALSE,20
+"A","AD","SimBU","A1: MV ISE",414.037768410352,TRUE,17
+"A","AD","SimBU","A2: logCPM KS",0.800666666666667,TRUE,17
+"A","AD","SimBU","A3: LibSize KS",0.486666666666667,TRUE,17
+"A","AD","SimBU","A4: Zeros/gene KS",0.999333333333333,TRUE,17
+"A","AD","SimBU","A5: Zeros/sample KS",1,TRUE,17
+"A","AD","SimBU","A6: BCV KS",1,TRUE,17
+"B","AD","SimBU","B1: GG Frobenius",850.141335890765,TRUE,17
+"B","AD","SimBU","B2: SS Frobenius",125.585804154224,TRUE,17
+"B","AD","SimBU","B3: RV coefficient",0.956915769164505,FALSE,17
+"B","AD","SimBU","B4: Procrustes M2",2.82502455801523,TRUE,17
+"B","AD","SimBU","B5: PVE correlation",0.953603296709283,FALSE,17
+"C","AD","SimBU","C1: Density (real)",0.00240480961923848,NA,17
+"C","AD","SimBU","C1: Density (sim)",0.00843286573146293,NA,17
+"C","AD","SimBU","C2: Modularity (real)",0.0156,NA,17
+"C","AD","SimBU","C2: Modularity (sim)",0.63601378507713,NA,17
+"C","AD","SimBU","C3: AvgDegree (real)",1.2,NA,17
+"C","AD","SimBU","C3: AvgDegree (sim)",4.208,NA,17
+"C","AD","SimBU","C4: Clustering (real)",0.930222020842773,NA,17
+"C","AD","SimBU","C4: Clustering (sim)",0.410846664065548,NA,17
+"C","AD","SimBU","C5: RelErr Density",2.50666666666667,TRUE,17
+"C","AD","SimBU","C6: RelErr Modularity",39.7701144280211,TRUE,17
+"C","AD","SimBU","C7: RelErr Degree",2.50666666666667,TRUE,17
+"C","AD","SimBU","C8: RelErr Clustering",0.558334833125833,TRUE,17
+"D","AD","SimBU","D1: ISE mean",414.037768410352,TRUE,17
+"D","AD","SimBU","D1: ISE SD",0,TRUE,17
+"D","AD","SimBU","D1: ISE CV",0,TRUE,17
+"D","AD","SimBU","D2: KS mean",0.800666666666667,TRUE,17
+"D","AD","SimBU","D2: KS SD",0,TRUE,17
+"E","AD","SimBU","E1: ROC AUC",0.719063157894737,FALSE,17
+"E","AD","SimBU","E1: PR AUC",0.0958556708860603,FALSE,17
+"E","AD","SimBU","E1: Precision",0,FALSE,17
+"E","AD","SimBU","E1: Recall",0,FALSE,17
+"E","AD","SimBU","E1: F1",0,FALSE,17
+"E","AD","SimBU","E2: Jaccard",0,FALSE,17
+"A","LUAD","compcodeR","A1: MV ISE",28.2401288924015,TRUE,14.4
+"A","LUAD","compcodeR","A2: logCPM KS",0.125626461744069,TRUE,14.4
+"A","LUAD","compcodeR","A3: LibSize KS",0.23,TRUE,14.4
+"A","LUAD","compcodeR","A4: Zeros/gene KS",0.161710658202472,TRUE,14.4
+"A","LUAD","compcodeR","A5: Zeros/sample KS",0.34,TRUE,14.4
+"A","LUAD","compcodeR","A6: BCV KS",0.860340795188774,TRUE,14.4
+"B","LUAD","compcodeR","B1: GG Frobenius",924.400619897526,TRUE,14.4
+"B","LUAD","compcodeR","B2: SS Frobenius",32.4102534991616,TRUE,14.4
+"B","LUAD","compcodeR","B3: RV coefficient",0.99395981609321,FALSE,14.4
+"B","LUAD","compcodeR","B4: Procrustes M2",0.976368353328975,TRUE,14.4
+"B","LUAD","compcodeR","B5: PVE correlation",0.995878740046934,FALSE,14.4
+"C","LUAD","compcodeR","C1: Density (real)",0.0155831663326653,NA,14.4
+"C","LUAD","compcodeR","C1: Density (sim)",0,NA,14.4
+"C","LUAD","compcodeR","C2: Modularity (real)",0.472898302680825,NA,14.4
+"C","LUAD","compcodeR","C2: Modularity (sim)",NA,NA,14.4
+"C","LUAD","compcodeR","C3: AvgDegree (real)",7.776,NA,14.4
+"C","LUAD","compcodeR","C3: AvgDegree (sim)",0,NA,14.4
+"C","LUAD","compcodeR","C4: Clustering (real)",0.649920279634513,NA,14.4
+"C","LUAD","compcodeR","C4: Clustering (sim)",NA,NA,14.4
+"C","LUAD","compcodeR","C5: RelErr Density",1,TRUE,14.4
+"C","LUAD","compcodeR","C6: RelErr Modularity",NA,TRUE,14.4
+"C","LUAD","compcodeR","C7: RelErr Degree",1,TRUE,14.4
+"C","LUAD","compcodeR","C8: RelErr Clustering",NA,TRUE,14.4
+"D","LUAD","compcodeR","D1: ISE mean",28.2401288924015,TRUE,14.4
+"D","LUAD","compcodeR","D1: ISE SD",0,TRUE,14.4
+"D","LUAD","compcodeR","D1: ISE CV",0,TRUE,14.4
+"D","LUAD","compcodeR","D2: KS mean",0.125626461744069,TRUE,14.4
+"D","LUAD","compcodeR","D2: KS SD",0,TRUE,14.4
+"E","LUAD","compcodeR","E1: ROC AUC",0.530543225533714,FALSE,14.4
+"E","LUAD","compcodeR","E1: PR AUC",0.0660753841532939,FALSE,14.4
+"E","LUAD","compcodeR","E1: Precision",0.0555555555555556,FALSE,14.4
+"E","LUAD","compcodeR","E1: Recall",0.0409356725146199,FALSE,14.4
+"E","LUAD","compcodeR","E1: F1",0.0471380471380471,FALSE,14.4
+"E","LUAD","compcodeR","E2: Jaccard",0.0241379310344828,FALSE,14.4
+"A","LUAD","powsimR","A1: MV ISE",14.634060890461,TRUE,25.5
+"A","LUAD","powsimR","A2: logCPM KS",0.17207900903917,TRUE,25.5
+"A","LUAD","powsimR","A3: LibSize KS",0.14,TRUE,25.5
+"A","LUAD","powsimR","A4: Zeros/gene KS",0.44727150987613,TRUE,25.5
+"A","LUAD","powsimR","A5: Zeros/sample KS",1,TRUE,25.5
+"A","LUAD","powsimR","A6: BCV KS",0.425510545698025,TRUE,25.5
+"B","LUAD","powsimR","B1: GG Frobenius",920.469948141402,TRUE,25.5
+"B","LUAD","powsimR","B2: SS Frobenius",26.2078118424536,TRUE,25.5
+"B","LUAD","powsimR","B3: RV coefficient",0.992526127440362,FALSE,25.5
+"B","LUAD","powsimR","B4: Procrustes M2",1.15914863280643,TRUE,25.5
+"B","LUAD","powsimR","B5: PVE correlation",0.713214528008529,FALSE,25.5
+"C","LUAD","powsimR","C1: Density (real)",0.0159118236472946,NA,25.5
+"C","LUAD","powsimR","C1: Density (sim)",0,NA,25.5
+"C","LUAD","powsimR","C2: Modularity (real)",0.461038900062814,NA,25.5
+"C","LUAD","powsimR","C2: Modularity (sim)",NA,NA,25.5
+"C","LUAD","powsimR","C3: AvgDegree (real)",7.94,NA,25.5
+"C","LUAD","powsimR","C3: AvgDegree (sim)",0,NA,25.5
+"C","LUAD","powsimR","C4: Clustering (real)",0.648294582792399,NA,25.5
+"C","LUAD","powsimR","C4: Clustering (sim)",NA,NA,25.5
+"C","LUAD","powsimR","C5: RelErr Density",1,TRUE,25.5
+"C","LUAD","powsimR","C6: RelErr Modularity",NA,TRUE,25.5
+"C","LUAD","powsimR","C7: RelErr Degree",1,TRUE,25.5
+"C","LUAD","powsimR","C8: RelErr Clustering",NA,TRUE,25.5
+"D","LUAD","powsimR","D1: ISE mean",14.634060890461,TRUE,25.5
+"D","LUAD","powsimR","D1: ISE SD",0,TRUE,25.5
+"D","LUAD","powsimR","D1: ISE CV",0,TRUE,25.5
+"D","LUAD","powsimR","D2: KS mean",0.17207900903917,TRUE,25.5
+"D","LUAD","powsimR","D2: KS SD",0,TRUE,25.5
+"E","LUAD","powsimR","E1: ROC AUC",0.506242523923445,FALSE,25.5
+"E","LUAD","powsimR","E1: PR AUC",0.0596206624883343,FALSE,25.5
+"E","LUAD","powsimR","E1: Precision",0,FALSE,25.5
+"E","LUAD","powsimR","E1: Recall",0,FALSE,25.5
+"E","LUAD","powsimR","E1: F1",0,FALSE,25.5
+"E","LUAD","powsimR","E2: Jaccard",0,FALSE,25.5
+"A","LUAD","SimSeq","A1: MV ISE",0.721873413438871,TRUE,4.4
+"A","LUAD","SimSeq","A2: logCPM KS",0.037,TRUE,4.4
+"A","LUAD","SimSeq","A3: LibSize KS",0.166666666666667,TRUE,4.4
+"A","LUAD","SimSeq","A4: Zeros/gene KS",0.02,TRUE,4.4
+"A","LUAD","SimSeq","A5: Zeros/sample KS",0.133333333333333,TRUE,4.4
+"A","LUAD","SimSeq","A6: BCV KS",0.0996666666666667,TRUE,4.4
+"B","LUAD","SimSeq","B1: GG Frobenius",521.265160842351,TRUE,4.4
+"B","LUAD","SimSeq","B2: SS Frobenius",1.58307263428231,TRUE,4.4
+"B","LUAD","SimSeq","B3: RV coefficient",0.997934534215312,FALSE,4.4
+"B","LUAD","SimSeq","B4: Procrustes M2",1.86234526068729,TRUE,4.4
+"B","LUAD","SimSeq","B5: PVE correlation",0.995240304308746,FALSE,4.4
+"C","LUAD","SimSeq","C1: Density (real)",0.060064128256513,NA,4.4
+"C","LUAD","SimSeq","C1: Density (sim)",0.0640561122244489,NA,4.4
+"C","LUAD","SimSeq","C2: Modularity (real)",0.401222777452737,NA,4.4
+"C","LUAD","SimSeq","C2: Modularity (sim)",0.152454806927472,NA,4.4
+"C","LUAD","SimSeq","C3: AvgDegree (real)",29.972,NA,4.4
+"C","LUAD","SimSeq","C3: AvgDegree (sim)",31.964,NA,4.4
+"C","LUAD","SimSeq","C4: Clustering (real)",0.898378868751841,NA,4.4
+"C","LUAD","SimSeq","C4: Clustering (sim)",0.96199875058139,NA,4.4
+"C","LUAD","SimSeq","C5: RelErr Density",0.066462031229147,TRUE,4.4
+"C","LUAD","SimSeq","C6: RelErr Modularity",0.620024546224994,TRUE,4.4
+"C","LUAD","SimSeq","C7: RelErr Degree",0.0664620312291471,TRUE,4.4
+"C","LUAD","SimSeq","C8: RelErr Clustering",0.0708163159691628,TRUE,4.4
+"D","LUAD","SimSeq","D1: ISE mean",0.723455183843337,TRUE,4.4
+"D","LUAD","SimSeq","D1: ISE SD",0.00486968685488245,TRUE,4.4
+"D","LUAD","SimSeq","D1: ISE CV",0.00673115206530468,TRUE,4.4
+"D","LUAD","SimSeq","D2: KS mean",0.0370666666666667,TRUE,4.4
+"D","LUAD","SimSeq","D2: KS SD",0.00076658614714046,TRUE,4.4
+"E","LUAD","SimSeq","E1: ROC AUC",NA,FALSE,4.4
+"E","LUAD","SimSeq","E1: PR AUC",NA,FALSE,4.4
+"E","LUAD","SimSeq","E1: Precision",NA,FALSE,4.4
+"E","LUAD","SimSeq","E1: Recall",NA,FALSE,4.4
+"E","LUAD","SimSeq","E1: F1",NA,FALSE,4.4
+"E","LUAD","SimSeq","E2: Jaccard",NA,FALSE,4.4
+"A","LUAD","seqgendiff","A1: MV ISE",0.0798810684320386,TRUE,18.8
+"A","LUAD","seqgendiff","A2: logCPM KS",0.009,TRUE,18.8
+"A","LUAD","seqgendiff","A3: LibSize KS",0.05,TRUE,18.8
+"A","LUAD","seqgendiff","A4: Zeros/gene KS",0.016,TRUE,18.8
+"A","LUAD","seqgendiff","A5: Zeros/sample KS",0.1,TRUE,18.8
+"A","LUAD","seqgendiff","A6: BCV KS",0.0146666666666667,TRUE,18.8
+"B","LUAD","seqgendiff","B1: GG Frobenius",110.137410921555,TRUE,18.8
+"B","LUAD","seqgendiff","B2: SS Frobenius",24.9348608275101,TRUE,18.8
+"B","LUAD","seqgendiff","B3: RV coefficient",0.986803144036066,FALSE,18.8
+"B","LUAD","seqgendiff","B4: Procrustes M2",2.05371896583982,TRUE,18.8
+"B","LUAD","seqgendiff","B5: PVE correlation",0.99995073208645,FALSE,18.8
+"C","LUAD","seqgendiff","C1: Density (real)",0.0155911823647295,NA,18.8
+"C","LUAD","seqgendiff","C1: Density (sim)",0.015190380761523,NA,18.8
+"C","LUAD","seqgendiff","C2: Modularity (real)",0.464492172269546,NA,18.8
+"C","LUAD","seqgendiff","C2: Modularity (sim)",0.464460843352525,NA,18.8
+"C","LUAD","seqgendiff","C3: AvgDegree (real)",7.78,NA,18.8
+"C","LUAD","seqgendiff","C3: AvgDegree (sim)",7.58,NA,18.8
+"C","LUAD","seqgendiff","C4: Clustering (real)",0.649601053647181,NA,18.8
+"C","LUAD","seqgendiff","C4: Clustering (sim)",0.643525064267352,NA,18.8
+"C","LUAD","seqgendiff","C5: RelErr Density",0.025706940874036,TRUE,18.8
+"C","LUAD","seqgendiff","C6: RelErr Modularity",6.74476748834049e-05,TRUE,18.8
+"C","LUAD","seqgendiff","C7: RelErr Degree",0.025706940874036,TRUE,18.8
+"C","LUAD","seqgendiff","C8: RelErr Clustering",0.00935341675589273,TRUE,18.8
+"D","LUAD","seqgendiff","D1: ISE mean",0.0798810684320386,TRUE,18.8
+"D","LUAD","seqgendiff","D1: ISE SD",0,TRUE,18.8
+"D","LUAD","seqgendiff","D1: ISE CV",0,TRUE,18.8
+"D","LUAD","seqgendiff","D2: KS mean",0.009,TRUE,18.8
+"D","LUAD","seqgendiff","D2: KS SD",0,TRUE,18.8
+"E","LUAD","seqgendiff","E1: ROC AUC",0.469588162700849,FALSE,18.8
+"E","LUAD","seqgendiff","E1: PR AUC",0.0539844795297512,FALSE,18.8
+"E","LUAD","seqgendiff","E1: Precision",0.0235602094240838,FALSE,18.8
+"E","LUAD","seqgendiff","E1: Recall",0.0526315789473684,FALSE,18.8
+"E","LUAD","seqgendiff","E1: F1",0.0325497287522604,FALSE,18.8
+"E","LUAD","seqgendiff","E2: Jaccard",0.0165441176470588,FALSE,18.8
+"A","LUAD","SPsimSeq","A1: MV ISE",11.7346406235643,TRUE,17
+"A","LUAD","SPsimSeq","A2: logCPM KS",0.0653333333333333,TRUE,17
+"A","LUAD","SPsimSeq","A3: LibSize KS",0.29,TRUE,17
+"A","LUAD","SPsimSeq","A4: Zeros/gene KS",0.101,TRUE,17
+"A","LUAD","SPsimSeq","A5: Zeros/sample KS",0.46,TRUE,17
+"A","LUAD","SPsimSeq","A6: BCV KS",0.117,TRUE,17
+"B","LUAD","SPsimSeq","B1: GG Frobenius",1158.24614720089,TRUE,17
+"B","LUAD","SPsimSeq","B2: SS Frobenius",23.2774657277576,TRUE,17
+"B","LUAD","SPsimSeq","B3: RV coefficient",0.990392740373598,FALSE,17
+"B","LUAD","SPsimSeq","B4: Procrustes M2",1.70743389618113,TRUE,17
+"B","LUAD","SPsimSeq","B5: PVE correlation",0.993592903999435,FALSE,17
+"C","LUAD","SPsimSeq","C1: Density (real)",0.0155911823647295,NA,17
+"C","LUAD","SPsimSeq","C1: Density (sim)",0.00494589178356713,NA,17
+"C","LUAD","SPsimSeq","C2: Modularity (real)",0.466351002174186,NA,17
+"C","LUAD","SPsimSeq","C2: Modularity (sim)",0.87792528809606,NA,17
+"C","LUAD","SPsimSeq","C3: AvgDegree (real)",7.78,NA,17
+"C","LUAD","SPsimSeq","C3: AvgDegree (sim)",2.468,NA,17
+"C","LUAD","SPsimSeq","C4: Clustering (real)",0.649601053647181,NA,17
+"C","LUAD","SPsimSeq","C4: Clustering (sim)",0.771077762619372,NA,17
+"C","LUAD","SPsimSeq","C5: RelErr Density",0.682776349614396,TRUE,17
+"C","LUAD","SPsimSeq","C6: RelErr Modularity",0.882541870829192,TRUE,17
+"C","LUAD","SPsimSeq","C7: RelErr Degree",0.682776349614396,TRUE,17
+"C","LUAD","SPsimSeq","C8: RelErr Clustering",0.187002019609052,TRUE,17
+"D","LUAD","SPsimSeq","D1: ISE mean",11.7346406235643,TRUE,17
+"D","LUAD","SPsimSeq","D1: ISE SD",0,TRUE,17
+"D","LUAD","SPsimSeq","D1: ISE CV",0,TRUE,17
+"D","LUAD","SPsimSeq","D2: KS mean",0.0653333333333333,TRUE,17
+"D","LUAD","SPsimSeq","D2: KS SD",0,TRUE,17
+"E","LUAD","SPsimSeq","E1: ROC AUC",0.497249663572151,FALSE,17
+"E","LUAD","SPsimSeq","E1: PR AUC",0.0611684003936221,FALSE,17
+"E","LUAD","SPsimSeq","E1: Precision",0.0629251700680272,FALSE,17
+"E","LUAD","SPsimSeq","E1: Recall",0.216374269005848,FALSE,17
+"E","LUAD","SPsimSeq","E1: F1",0.0974967061923584,FALSE,17
+"E","LUAD","SPsimSeq","E2: Jaccard",0.0512465373961219,FALSE,17
+"A","LUAD","Splatter","A1: MV ISE",14.6480761526103,TRUE,16.6
+"A","LUAD","Splatter","A2: logCPM KS",0.256666666666667,TRUE,16.6
+"A","LUAD","Splatter","A3: LibSize KS",0.11,TRUE,16.6
+"A","LUAD","Splatter","A4: Zeros/gene KS",0.116666666666667,TRUE,16.6
+"A","LUAD","Splatter","A5: Zeros/sample KS",0.49,TRUE,16.6
+"A","LUAD","Splatter","A6: BCV KS",0.539666666666667,TRUE,16.6
+"B","LUAD","Splatter","B1: GG Frobenius",924.901914579281,TRUE,16.6
+"B","LUAD","Splatter","B2: SS Frobenius",20.2362114124145,TRUE,16.6
+"B","LUAD","Splatter","B3: RV coefficient",0.993450350121103,FALSE,16.6
+"B","LUAD","Splatter","B4: Procrustes M2",1.2522605883532,TRUE,16.6
+"B","LUAD","Splatter","B5: PVE correlation",0.988387708094927,FALSE,16.6
+"C","LUAD","Splatter","C1: Density (real)",0.0155911823647295,NA,16.6
+"C","LUAD","Splatter","C1: Density (sim)",0,NA,16.6
+"C","LUAD","Splatter","C2: Modularity (real)",0.472553313816324,NA,16.6
+"C","LUAD","Splatter","C2: Modularity (sim)",NA,NA,16.6
+"C","LUAD","Splatter","C3: AvgDegree (real)",7.78,NA,16.6
+"C","LUAD","Splatter","C3: AvgDegree (sim)",0,NA,16.6
+"C","LUAD","Splatter","C4: Clustering (real)",0.649601053647181,NA,16.6
+"C","LUAD","Splatter","C4: Clustering (sim)",NA,NA,16.6
+"C","LUAD","Splatter","C5: RelErr Density",1,TRUE,16.6
+"C","LUAD","Splatter","C6: RelErr Modularity",NA,TRUE,16.6
+"C","LUAD","Splatter","C7: RelErr Degree",1,TRUE,16.6
+"C","LUAD","Splatter","C8: RelErr Clustering",NA,TRUE,16.6
+"D","LUAD","Splatter","D1: ISE mean",14.6479247784744,TRUE,16.6
+"D","LUAD","Splatter","D1: ISE SD",0.00014019565836891,TRUE,16.6
+"D","LUAD","Splatter","D1: ISE CV",9.57102528099629e-06,TRUE,16.6
+"D","LUAD","Splatter","D2: KS mean",0.256666666666667,TRUE,16.6
+"D","LUAD","Splatter","D2: KS SD",0,TRUE,16.6
+"E","LUAD","Splatter","E1: ROC AUC",0.494511730014325,FALSE,16.6
+"E","LUAD","Splatter","E1: PR AUC",0.0580508005729355,FALSE,16.6
+"E","LUAD","Splatter","E1: Precision",0,FALSE,16.6
+"E","LUAD","Splatter","E1: Recall",0,FALSE,16.6
+"E","LUAD","Splatter","E1: F1",0,FALSE,16.6
+"E","LUAD","Splatter","E2: Jaccard",0,FALSE,16.6
+"A","LUAD","SimBU","A1: MV ISE",32.0532335741289,TRUE,13.4
+"A","LUAD","SimBU","A2: logCPM KS",0.254,TRUE,13.4
+"A","LUAD","SimBU","A3: LibSize KS",0.51,TRUE,13.4
+"A","LUAD","SimBU","A4: Zeros/gene KS",0.567,TRUE,13.4
+"A","LUAD","SimBU","A5: Zeros/sample KS",0.98,TRUE,13.4
+"A","LUAD","SimBU","A6: BCV KS",0.966,TRUE,13.4
+"B","LUAD","SimBU","B1: GG Frobenius",1068.97263799317,TRUE,13.4
+"B","LUAD","SimBU","B2: SS Frobenius",34.8680329178683,TRUE,13.4
+"B","LUAD","SimBU","B3: RV coefficient",0.993453337048798,FALSE,13.4
+"B","LUAD","SimBU","B4: Procrustes M2",2.13666187634412,TRUE,13.4
+"B","LUAD","SimBU","B5: PVE correlation",0.98664256331089,FALSE,13.4
+"C","LUAD","SimBU","C1: Density (real)",0.0155911823647295,NA,13.4
+"C","LUAD","SimBU","C1: Density (sim)",0.0590140280561122,NA,13.4
+"C","LUAD","SimBU","C2: Modularity (real)",0.466627103971028,NA,13.4
+"C","LUAD","SimBU","C2: Modularity (sim)",0.517462632735736,NA,13.4
+"C","LUAD","SimBU","C3: AvgDegree (real)",7.78,NA,13.4
+"C","LUAD","SimBU","C3: AvgDegree (sim)",29.448,NA,13.4
+"C","LUAD","SimBU","C4: Clustering (real)",0.649601053647181,NA,13.4
+"C","LUAD","SimBU","C4: Clustering (sim)",0.965066348109644,NA,13.4
+"C","LUAD","SimBU","C5: RelErr Density",2.78508997429306,TRUE,13.4
+"C","LUAD","SimBU","C6: RelErr Modularity",0.108942511766021,TRUE,13.4
+"C","LUAD","SimBU","C7: RelErr Degree",2.78508997429306,TRUE,13.4
+"C","LUAD","SimBU","C8: RelErr Clustering",0.485629283837033,TRUE,13.4
+"D","LUAD","SimBU","D1: ISE mean",32.0532335741289,TRUE,13.4
+"D","LUAD","SimBU","D1: ISE SD",0,TRUE,13.4
+"D","LUAD","SimBU","D1: ISE CV",0,TRUE,13.4
+"D","LUAD","SimBU","D2: KS mean",0.254,TRUE,13.4
+"D","LUAD","SimBU","D2: KS SD",0,TRUE,13.4
+"E","LUAD","SimBU","E1: ROC AUC",0.604714330896169,FALSE,13.4
+"E","LUAD","SimBU","E1: PR AUC",0.101504819260073,FALSE,13.4
+"E","LUAD","SimBU","E1: Precision",0,FALSE,13.4
+"E","LUAD","SimBU","E1: Recall",0,FALSE,13.4
+"E","LUAD","SimBU","E1: F1",0,FALSE,13.4
+"E","LUAD","SimBU","E2: Jaccard",0,FALSE,13.4

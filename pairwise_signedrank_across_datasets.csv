@@ -1,0 +1,566 @@
+"Metric","Sim1","Sim2","n_datasets","signedrank_p","p_adj_BH"
+"A1: MV ISE","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A1: MV ISE","compcodeR","SimBU",5,0.125,0.334390862944162
+"A1: MV ISE","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"A1: MV ISE","compcodeR","Splatter",5,0.0625,0.200838414634146
+"A1: MV ISE","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"A1: MV ISE","compcodeR","powsimR",2,0.5,0.68979057591623
+"A1: MV ISE","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A1: MV ISE","seqgendiff","SimSeq",5,0.125,0.334390862944162
+"A1: MV ISE","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A1: MV ISE","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A1: MV ISE","seqgendiff","powsimR",2,0.5,0.68979057591623
+"A1: MV ISE","SimBU","SimSeq",5,0.0625,0.200838414634146
+"A1: MV ISE","SimBU","Splatter",5,0.0625,0.200838414634146
+"A1: MV ISE","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"A1: MV ISE","SimBU","powsimR",2,0.5,0.68979057591623
+"A1: MV ISE","SimSeq","Splatter",5,0.3125,0.609953703703704
+"A1: MV ISE","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"A1: MV ISE","SimSeq","powsimR",2,1,1
+"A1: MV ISE","Splatter","SPsimSeq",5,0.625,0.803353658536585
+"A1: MV ISE","Splatter","powsimR",2,0.5,0.68979057591623
+"A1: MV ISE","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"A2: logCPM KS","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A2: logCPM KS","compcodeR","SimBU",5,0.125,0.334390862944162
+"A2: logCPM KS","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"A2: logCPM KS","compcodeR","Splatter",5,0.8125,0.96875
+"A2: logCPM KS","compcodeR","SPsimSeq",5,0.4375,0.68979057591623
+"A2: logCPM KS","compcodeR","powsimR",2,0.5,0.68979057591623
+"A2: logCPM KS","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A2: logCPM KS","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"A2: logCPM KS","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A2: logCPM KS","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A2: logCPM KS","seqgendiff","powsimR",2,1,1
+"A2: logCPM KS","SimBU","SimSeq",5,0.0625,0.200838414634146
+"A2: logCPM KS","SimBU","Splatter",5,0.1875,0.422275641025641
+"A2: logCPM KS","SimBU","SPsimSeq",5,0.125,0.334390862944162
+"A2: logCPM KS","SimBU","powsimR",2,0.5,0.68979057591623
+"A2: logCPM KS","SimSeq","Splatter",5,0.0625,0.200838414634146
+"A2: logCPM KS","SimSeq","SPsimSeq",5,0.4375,0.68979057591623
+"A2: logCPM KS","SimSeq","powsimR",2,0.5,0.68979057591623
+"A2: logCPM KS","Splatter","SPsimSeq",5,0.4375,0.68979057591623
+"A2: logCPM KS","Splatter","powsimR",2,0.5,0.68979057591623
+"A2: logCPM KS","SPsimSeq","powsimR",2,1,1
+"A3: LibSize KS","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A3: LibSize KS","compcodeR","SimBU",5,0.0625,0.200838414634146
+"A3: LibSize KS","compcodeR","SimSeq",5,0.625,0.803353658536585
+"A3: LibSize KS","compcodeR","Splatter",5,0.125,0.334390862944162
+"A3: LibSize KS","compcodeR","SPsimSeq",5,1,1
+"A3: LibSize KS","compcodeR","powsimR",2,0.5,0.68979057591623
+"A3: LibSize KS","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A3: LibSize KS","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"A3: LibSize KS","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A3: LibSize KS","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A3: LibSize KS","seqgendiff","powsimR",2,0.5,0.68979057591623
+"A3: LibSize KS","SimBU","SimSeq",5,0.1875,0.422275641025641
+"A3: LibSize KS","SimBU","Splatter",5,0.0625,0.200838414634146
+"A3: LibSize KS","SimBU","SPsimSeq",5,0.1875,0.422275641025641
+"A3: LibSize KS","SimBU","powsimR",2,0.5,0.68979057591623
+"A3: LibSize KS","SimSeq","Splatter",5,0.3125,0.609953703703704
+"A3: LibSize KS","SimSeq","SPsimSeq",5,0.8125,0.96875
+"A3: LibSize KS","SimSeq","powsimR",2,0.5,0.68979057591623
+"A3: LibSize KS","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"A3: LibSize KS","Splatter","powsimR",2,0.5,0.68979057591623
+"A3: LibSize KS","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"A4: Zeros/gene KS","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","compcodeR","SimBU",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","compcodeR","Splatter",5,0.4375,0.68979057591623
+"A4: Zeros/gene KS","compcodeR","SPsimSeq",5,0.3125,0.609953703703704
+"A4: Zeros/gene KS","compcodeR","powsimR",2,0.5,0.68979057591623
+"A4: Zeros/gene KS","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","seqgendiff","SimSeq",5,0.1875,0.422275641025641
+"A4: Zeros/gene KS","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","seqgendiff","powsimR",2,0.5,0.68979057591623
+"A4: Zeros/gene KS","SimBU","SimSeq",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","SimBU","Splatter",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","SimBU","powsimR",2,0.5,0.68979057591623
+"A4: Zeros/gene KS","SimSeq","Splatter",5,0.0625,0.200838414634146
+"A4: Zeros/gene KS","SimSeq","SPsimSeq",5,0.3125,0.609953703703704
+"A4: Zeros/gene KS","SimSeq","powsimR",2,1,1
+"A4: Zeros/gene KS","Splatter","SPsimSeq",5,0.625,0.803353658536585
+"A4: Zeros/gene KS","Splatter","powsimR",2,0.5,0.68979057591623
+"A4: Zeros/gene KS","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"A5: Zeros/sample KS","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","compcodeR","SimBU",5,0.100348246462291,0.32050621748865
+"A5: Zeros/sample KS","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","compcodeR","Splatter",5,0.625,0.803353658536585
+"A5: Zeros/sample KS","compcodeR","SPsimSeq",5,0.201242620957724,0.451297281892428
+"A5: Zeros/sample KS","compcodeR","powsimR",2,0.5,0.68979057591623
+"A5: Zeros/sample KS","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","seqgendiff","SimSeq",5,0.3125,0.609953703703704
+"A5: Zeros/sample KS","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","seqgendiff","powsimR",2,1,1
+"A5: Zeros/sample KS","SimBU","SimSeq",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","SimBU","Splatter",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"A5: Zeros/sample KS","SimBU","powsimR",2,0.5,0.68979057591623
+"A5: Zeros/sample KS","SimSeq","Splatter",5,0.125,0.334390862944162
+"A5: Zeros/sample KS","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"A5: Zeros/sample KS","SimSeq","powsimR",2,1,1
+"A5: Zeros/sample KS","Splatter","SPsimSeq",5,0.1875,0.422275641025641
+"A5: Zeros/sample KS","Splatter","powsimR",2,0.5,0.68979057591623
+"A5: Zeros/sample KS","SPsimSeq","powsimR",2,1,1
+"A6: BCV KS","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"A6: BCV KS","compcodeR","SimBU",5,0.0625,0.200838414634146
+"A6: BCV KS","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","compcodeR","Splatter",5,0.125,0.334390862944162
+"A6: BCV KS","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","compcodeR","powsimR",2,0.5,0.68979057591623
+"A6: BCV KS","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"A6: BCV KS","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"A6: BCV KS","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","seqgendiff","powsimR",2,0.5,0.68979057591623
+"A6: BCV KS","SimBU","SimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","SimBU","Splatter",5,0.0625,0.200838414634146
+"A6: BCV KS","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"A6: BCV KS","SimBU","powsimR",2,0.5,0.68979057591623
+"A6: BCV KS","SimSeq","Splatter",5,0.125,0.334390862944162
+"A6: BCV KS","SimSeq","SPsimSeq",5,0.625,0.803353658536585
+"A6: BCV KS","SimSeq","powsimR",2,1,1
+"A6: BCV KS","Splatter","SPsimSeq",5,0.3125,0.609953703703704
+"A6: BCV KS","Splatter","powsimR",2,1,1
+"A6: BCV KS","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"B1: GG Frobenius","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"B1: GG Frobenius","compcodeR","SimBU",5,0.125,0.334390862944162
+"B1: GG Frobenius","compcodeR","SimSeq",5,1,1
+"B1: GG Frobenius","compcodeR","Splatter",5,0.125,0.334390862944162
+"B1: GG Frobenius","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"B1: GG Frobenius","compcodeR","powsimR",2,0.5,0.68979057591623
+"B1: GG Frobenius","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"B1: GG Frobenius","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"B1: GG Frobenius","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"B1: GG Frobenius","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"B1: GG Frobenius","seqgendiff","powsimR",2,0.5,0.68979057591623
+"B1: GG Frobenius","SimBU","SimSeq",5,0.125,0.334390862944162
+"B1: GG Frobenius","SimBU","Splatter",5,0.125,0.334390862944162
+"B1: GG Frobenius","SimBU","SPsimSeq",5,0.4375,0.68979057591623
+"B1: GG Frobenius","SimBU","powsimR",2,1,1
+"B1: GG Frobenius","SimSeq","Splatter",5,1,1
+"B1: GG Frobenius","SimSeq","SPsimSeq",5,0.625,0.803353658536585
+"B1: GG Frobenius","SimSeq","powsimR",2,0.5,0.68979057591623
+"B1: GG Frobenius","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"B1: GG Frobenius","Splatter","powsimR",2,1,1
+"B1: GG Frobenius","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"B2: SS Frobenius","compcodeR","SimBU",5,0.125,0.334390862944162
+"B2: SS Frobenius","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","compcodeR","Splatter",5,0.0625,0.200838414634146
+"B2: SS Frobenius","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","compcodeR","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"B2: SS Frobenius","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","seqgendiff","Splatter",5,0.8125,0.96875
+"B2: SS Frobenius","seqgendiff","SPsimSeq",5,0.3125,0.609953703703704
+"B2: SS Frobenius","seqgendiff","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","SimBU","SimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","SimBU","Splatter",5,0.0625,0.200838414634146
+"B2: SS Frobenius","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","SimBU","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","SimSeq","Splatter",5,0.0625,0.200838414634146
+"B2: SS Frobenius","SimSeq","SPsimSeq",5,0.0625,0.200838414634146
+"B2: SS Frobenius","SimSeq","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","Splatter","SPsimSeq",5,1,1
+"B2: SS Frobenius","Splatter","powsimR",2,0.5,0.68979057591623
+"B2: SS Frobenius","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"B3: RV coefficient","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"B3: RV coefficient","compcodeR","SimBU",5,0.4375,0.68979057591623
+"B3: RV coefficient","compcodeR","SimSeq",5,1,1
+"B3: RV coefficient","compcodeR","Splatter",5,0.8125,0.96875
+"B3: RV coefficient","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"B3: RV coefficient","compcodeR","powsimR",2,1,1
+"B3: RV coefficient","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"B3: RV coefficient","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"B3: RV coefficient","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"B3: RV coefficient","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"B3: RV coefficient","seqgendiff","powsimR",2,0.5,0.68979057591623
+"B3: RV coefficient","SimBU","SimSeq",5,1,1
+"B3: RV coefficient","SimBU","Splatter",5,1,1
+"B3: RV coefficient","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"B3: RV coefficient","SimBU","powsimR",2,0.5,0.68979057591623
+"B3: RV coefficient","SimSeq","Splatter",5,0.8125,0.96875
+"B3: RV coefficient","SimSeq","SPsimSeq",5,0.3125,0.609953703703704
+"B3: RV coefficient","SimSeq","powsimR",2,0.5,0.68979057591623
+"B3: RV coefficient","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"B3: RV coefficient","Splatter","powsimR",2,1,1
+"B3: RV coefficient","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"B4: Procrustes M2","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"B4: Procrustes M2","compcodeR","SimBU",5,0.0625,0.200838414634146
+"B4: Procrustes M2","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","compcodeR","Splatter",5,0.3125,0.609953703703704
+"B4: Procrustes M2","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","compcodeR","powsimR",2,0.5,0.68979057591623
+"B4: Procrustes M2","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"B4: Procrustes M2","seqgendiff","SimSeq",5,1,1
+"B4: Procrustes M2","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"B4: Procrustes M2","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","seqgendiff","powsimR",2,0.5,0.68979057591623
+"B4: Procrustes M2","SimBU","SimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","SimBU","Splatter",5,0.0625,0.200838414634146
+"B4: Procrustes M2","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","SimBU","powsimR",2,0.5,0.68979057591623
+"B4: Procrustes M2","SimSeq","Splatter",5,0.0625,0.200838414634146
+"B4: Procrustes M2","SimSeq","SPsimSeq",5,0.625,0.803353658536585
+"B4: Procrustes M2","SimSeq","powsimR",2,0.5,0.68979057591623
+"B4: Procrustes M2","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"B4: Procrustes M2","Splatter","powsimR",2,1,1
+"B4: Procrustes M2","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"B5: PVE correlation","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"B5: PVE correlation","compcodeR","SimBU",5,0.3125,0.609953703703704
+"B5: PVE correlation","compcodeR","SimSeq",5,1,1
+"B5: PVE correlation","compcodeR","Splatter",5,0.3125,0.609953703703704
+"B5: PVE correlation","compcodeR","SPsimSeq",5,0.3125,0.609953703703704
+"B5: PVE correlation","compcodeR","powsimR",2,0.5,0.68979057591623
+"B5: PVE correlation","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"B5: PVE correlation","seqgendiff","SimSeq",5,0.0625,0.200838414634146
+"B5: PVE correlation","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"B5: PVE correlation","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"B5: PVE correlation","seqgendiff","powsimR",2,0.5,0.68979057591623
+"B5: PVE correlation","SimBU","SimSeq",5,0.625,0.803353658536585
+"B5: PVE correlation","SimBU","Splatter",5,0.1875,0.422275641025641
+"B5: PVE correlation","SimBU","SPsimSeq",5,0.4375,0.68979057591623
+"B5: PVE correlation","SimBU","powsimR",2,0.5,0.68979057591623
+"B5: PVE correlation","SimSeq","Splatter",5,0.0625,0.200838414634146
+"B5: PVE correlation","SimSeq","SPsimSeq",5,0.8125,0.96875
+"B5: PVE correlation","SimSeq","powsimR",2,1,1
+"B5: PVE correlation","Splatter","SPsimSeq",5,0.1875,0.422275641025641
+"B5: PVE correlation","Splatter","powsimR",2,0.5,0.68979057591623
+"B5: PVE correlation","SPsimSeq","powsimR",2,1,1
+"C1: Density (real)","compcodeR","seqgendiff",5,0.422678074170635,0.68979057591623
+"C1: Density (real)","compcodeR","SimBU",5,0.422678074170635,0.68979057591623
+"C1: Density (real)","compcodeR","SimSeq",5,0.1875,0.422275641025641
+"C1: Density (real)","compcodeR","Splatter",5,0.422678074170635,0.68979057591623
+"C1: Density (real)","compcodeR","SPsimSeq",5,0.422678074170635,0.68979057591623
+"C1: Density (real)","compcodeR","powsimR",2,1,1
+"C1: Density (real)","seqgendiff","SimBU",5,NA,NA
+"C1: Density (real)","seqgendiff","SimSeq",5,0.1875,0.422275641025641
+"C1: Density (real)","seqgendiff","Splatter",5,NA,NA
+"C1: Density (real)","seqgendiff","SPsimSeq",5,NA,NA
+"C1: Density (real)","seqgendiff","powsimR",2,NA,NA
+"C1: Density (real)","SimBU","SimSeq",5,0.1875,0.422275641025641
+"C1: Density (real)","SimBU","Splatter",5,NA,NA
+"C1: Density (real)","SimBU","SPsimSeq",5,NA,NA
+"C1: Density (real)","SimBU","powsimR",2,NA,NA
+"C1: Density (real)","SimSeq","Splatter",5,0.1875,0.422275641025641
+"C1: Density (real)","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"C1: Density (real)","SimSeq","powsimR",2,0.5,0.68979057591623
+"C1: Density (real)","Splatter","SPsimSeq",5,NA,NA
+"C1: Density (real)","Splatter","powsimR",2,NA,NA
+"C1: Density (real)","SPsimSeq","powsimR",2,NA,NA
+"C1: Density (sim)","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"C1: Density (sim)","compcodeR","SimBU",5,0.0625,0.200838414634146
+"C1: Density (sim)","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"C1: Density (sim)","compcodeR","Splatter",5,0.855132140584706,1
+"C1: Density (sim)","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"C1: Density (sim)","compcodeR","powsimR",2,0.5,0.68979057591623
+"C1: Density (sim)","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"C1: Density (sim)","seqgendiff","SimSeq",5,0.4375,0.68979057591623
+"C1: Density (sim)","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"C1: Density (sim)","seqgendiff","SPsimSeq",5,0.8125,0.96875
+"C1: Density (sim)","seqgendiff","powsimR",2,0.5,0.68979057591623
+"C1: Density (sim)","SimBU","SimSeq",5,0.0625,0.200838414634146
+"C1: Density (sim)","SimBU","Splatter",5,0.0625,0.200838414634146
+"C1: Density (sim)","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C1: Density (sim)","SimBU","powsimR",2,0.5,0.68979057591623
+"C1: Density (sim)","SimSeq","Splatter",5,0.0625,0.200838414634146
+"C1: Density (sim)","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"C1: Density (sim)","SimSeq","powsimR",2,0.5,0.68979057591623
+"C1: Density (sim)","Splatter","SPsimSeq",5,0.125,0.334390862944162
+"C1: Density (sim)","Splatter","powsimR",2,1,1
+"C1: Density (sim)","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"C2: Modularity (real)","compcodeR","seqgendiff",5,0.18144920772142,0.422275641025641
+"C2: Modularity (real)","compcodeR","SimBU",5,0.18144920772142,0.422275641025641
+"C2: Modularity (real)","compcodeR","SimSeq",5,1,1
+"C2: Modularity (real)","compcodeR","Splatter",5,0.18144920772142,0.422275641025641
+"C2: Modularity (real)","compcodeR","SPsimSeq",5,0.18144920772142,0.422275641025641
+"C2: Modularity (real)","compcodeR","powsimR",2,1,1
+"C2: Modularity (real)","seqgendiff","SimBU",5,0.422678074170635,0.68979057591623
+"C2: Modularity (real)","seqgendiff","SimSeq",5,1,1
+"C2: Modularity (real)","seqgendiff","Splatter",5,0.789268026134281,0.96875
+"C2: Modularity (real)","seqgendiff","SPsimSeq",5,1,1
+"C2: Modularity (real)","seqgendiff","powsimR",2,1,1
+"C2: Modularity (real)","SimBU","SimSeq",5,1,1
+"C2: Modularity (real)","SimBU","Splatter",5,1,1
+"C2: Modularity (real)","SimBU","SPsimSeq",5,1,1
+"C2: Modularity (real)","SimBU","powsimR",2,1,1
+"C2: Modularity (real)","SimSeq","Splatter",5,1,1
+"C2: Modularity (real)","SimSeq","SPsimSeq",5,1,1
+"C2: Modularity (real)","SimSeq","powsimR",2,1,1
+"C2: Modularity (real)","Splatter","SPsimSeq",5,0.789268026134281,0.96875
+"C2: Modularity (real)","Splatter","powsimR",2,1,1
+"C2: Modularity (real)","SPsimSeq","powsimR",2,1,1
+"C2: Modularity (sim)","seqgendiff","SimBU",5,0.8125,0.96875
+"C2: Modularity (sim)","seqgendiff","SimSeq",5,0.8125,0.96875
+"C2: Modularity (sim)","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"C2: Modularity (sim)","seqgendiff","compcodeR",4,0.125,0.334390862944162
+"C2: Modularity (sim)","SimBU","SimSeq",5,1,1
+"C2: Modularity (sim)","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C2: Modularity (sim)","SimBU","compcodeR",4,0.125,0.334390862944162
+"C2: Modularity (sim)","SimSeq","SPsimSeq",5,0.125,0.334390862944162
+"C2: Modularity (sim)","SimSeq","compcodeR",4,0.125,0.334390862944162
+"C2: Modularity (sim)","SPsimSeq","compcodeR",4,0.125,0.334390862944162
+"C3: AvgDegree (real)","compcodeR","seqgendiff",5,0.422678074170635,0.68979057591623
+"C3: AvgDegree (real)","compcodeR","SimBU",5,0.422678074170635,0.68979057591623
+"C3: AvgDegree (real)","compcodeR","SimSeq",5,0.1875,0.422275641025641
+"C3: AvgDegree (real)","compcodeR","Splatter",5,0.422678074170635,0.68979057591623
+"C3: AvgDegree (real)","compcodeR","SPsimSeq",5,0.422678074170635,0.68979057591623
+"C3: AvgDegree (real)","compcodeR","powsimR",2,1,1
+"C3: AvgDegree (real)","seqgendiff","SimBU",5,NA,NA
+"C3: AvgDegree (real)","seqgendiff","SimSeq",5,0.1875,0.422275641025641
+"C3: AvgDegree (real)","seqgendiff","Splatter",5,NA,NA
+"C3: AvgDegree (real)","seqgendiff","SPsimSeq",5,NA,NA
+"C3: AvgDegree (real)","seqgendiff","powsimR",2,NA,NA
+"C3: AvgDegree (real)","SimBU","SimSeq",5,0.1875,0.422275641025641
+"C3: AvgDegree (real)","SimBU","Splatter",5,NA,NA
+"C3: AvgDegree (real)","SimBU","SPsimSeq",5,NA,NA
+"C3: AvgDegree (real)","SimBU","powsimR",2,NA,NA
+"C3: AvgDegree (real)","SimSeq","Splatter",5,0.1875,0.422275641025641
+"C3: AvgDegree (real)","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"C3: AvgDegree (real)","SimSeq","powsimR",2,0.5,0.68979057591623
+"C3: AvgDegree (real)","Splatter","SPsimSeq",5,NA,NA
+"C3: AvgDegree (real)","Splatter","powsimR",2,NA,NA
+"C3: AvgDegree (real)","SPsimSeq","powsimR",2,NA,NA
+"C3: AvgDegree (sim)","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","compcodeR","SimBU",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","compcodeR","SimSeq",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","compcodeR","Splatter",5,0.855132140584706,1
+"C3: AvgDegree (sim)","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","compcodeR","powsimR",2,0.5,0.68979057591623
+"C3: AvgDegree (sim)","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","seqgendiff","SimSeq",5,0.4375,0.68979057591623
+"C3: AvgDegree (sim)","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","seqgendiff","SPsimSeq",5,0.8125,0.96875
+"C3: AvgDegree (sim)","seqgendiff","powsimR",2,0.5,0.68979057591623
+"C3: AvgDegree (sim)","SimBU","SimSeq",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","SimBU","Splatter",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","SimBU","powsimR",2,0.5,0.68979057591623
+"C3: AvgDegree (sim)","SimSeq","Splatter",5,0.0625,0.200838414634146
+"C3: AvgDegree (sim)","SimSeq","SPsimSeq",5,0.1875,0.422275641025641
+"C3: AvgDegree (sim)","SimSeq","powsimR",2,0.5,0.68979057591623
+"C3: AvgDegree (sim)","Splatter","SPsimSeq",5,0.125,0.334390862944162
+"C3: AvgDegree (sim)","Splatter","powsimR",2,1,1
+"C3: AvgDegree (sim)","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"C4: Clustering (real)","compcodeR","seqgendiff",5,1,1
+"C4: Clustering (real)","compcodeR","SimBU",5,1,1
+"C4: Clustering (real)","compcodeR","SimSeq",5,0.8125,0.96875
+"C4: Clustering (real)","compcodeR","Splatter",5,1,1
+"C4: Clustering (real)","compcodeR","SPsimSeq",5,1,1
+"C4: Clustering (real)","compcodeR","powsimR",2,1,1
+"C4: Clustering (real)","seqgendiff","SimBU",5,NA,NA
+"C4: Clustering (real)","seqgendiff","SimSeq",5,0.8125,0.96875
+"C4: Clustering (real)","seqgendiff","Splatter",5,NA,NA
+"C4: Clustering (real)","seqgendiff","SPsimSeq",5,NA,NA
+"C4: Clustering (real)","seqgendiff","powsimR",2,NA,NA
+"C4: Clustering (real)","SimBU","SimSeq",5,0.8125,0.96875
+"C4: Clustering (real)","SimBU","Splatter",5,NA,NA
+"C4: Clustering (real)","SimBU","SPsimSeq",5,NA,NA
+"C4: Clustering (real)","SimBU","powsimR",2,NA,NA
+"C4: Clustering (real)","SimSeq","Splatter",5,0.8125,0.96875
+"C4: Clustering (real)","SimSeq","SPsimSeq",5,0.8125,0.96875
+"C4: Clustering (real)","SimSeq","powsimR",2,0.5,0.68979057591623
+"C4: Clustering (real)","Splatter","SPsimSeq",5,NA,NA
+"C4: Clustering (real)","Splatter","powsimR",2,NA,NA
+"C4: Clustering (real)","SPsimSeq","powsimR",2,NA,NA
+"C4: Clustering (sim)","seqgendiff","SimBU",5,1,1
+"C4: Clustering (sim)","seqgendiff","SimSeq",5,0.3125,0.609953703703704
+"C4: Clustering (sim)","seqgendiff","SPsimSeq",5,1,1
+"C4: Clustering (sim)","seqgendiff","compcodeR",3,0.25,0.542181069958848
+"C4: Clustering (sim)","SimBU","SimSeq",5,0.625,0.803353658536585
+"C4: Clustering (sim)","SimBU","SPsimSeq",5,1,1
+"C4: Clustering (sim)","SimBU","compcodeR",3,0.25,0.542181069958848
+"C4: Clustering (sim)","SimSeq","SPsimSeq",5,1,1
+"C4: Clustering (sim)","SimSeq","compcodeR",3,0.25,0.542181069958848
+"C4: Clustering (sim)","SPsimSeq","compcodeR",3,0.25,0.542181069958848
+"C5: RelErr Density","compcodeR","seqgendiff",5,0.625,0.803353658536585
+"C5: RelErr Density","compcodeR","SimBU",5,0.0625,0.200838414634146
+"C5: RelErr Density","compcodeR","SimSeq",5,0.8125,0.96875
+"C5: RelErr Density","compcodeR","Splatter",5,0.855132140584706,1
+"C5: RelErr Density","compcodeR","SPsimSeq",5,0.8125,0.96875
+"C5: RelErr Density","compcodeR","powsimR",2,0.5,0.68979057591623
+"C5: RelErr Density","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"C5: RelErr Density","seqgendiff","SimSeq",5,0.3125,0.609953703703704
+"C5: RelErr Density","seqgendiff","Splatter",5,0.625,0.803353658536585
+"C5: RelErr Density","seqgendiff","SPsimSeq",5,0.3125,0.609953703703704
+"C5: RelErr Density","seqgendiff","powsimR",2,1,1
+"C5: RelErr Density","SimBU","SimSeq",5,0.125,0.334390862944162
+"C5: RelErr Density","SimBU","Splatter",5,0.0625,0.200838414634146
+"C5: RelErr Density","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C5: RelErr Density","SimBU","powsimR",2,0.5,0.68979057591623
+"C5: RelErr Density","SimSeq","Splatter",5,0.8125,0.96875
+"C5: RelErr Density","SimSeq","SPsimSeq",5,0.625,0.803353658536585
+"C5: RelErr Density","SimSeq","powsimR",2,1,1
+"C5: RelErr Density","Splatter","SPsimSeq",5,0.625,0.803353658536585
+"C5: RelErr Density","Splatter","powsimR",2,1,1
+"C5: RelErr Density","SPsimSeq","powsimR",2,1,1
+"C6: RelErr Modularity","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"C6: RelErr Modularity","seqgendiff","SimSeq",5,0.125,0.334390862944162
+"C6: RelErr Modularity","seqgendiff","SPsimSeq",5,0.0625,0.200838414634146
+"C6: RelErr Modularity","seqgendiff","compcodeR",4,0.125,0.334390862944162
+"C6: RelErr Modularity","SimBU","SimSeq",5,0.625,0.803353658536585
+"C6: RelErr Modularity","SimBU","SPsimSeq",5,0.8125,0.96875
+"C6: RelErr Modularity","SimBU","compcodeR",4,0.125,0.334390862944162
+"C6: RelErr Modularity","SimSeq","SPsimSeq",5,0.4375,0.68979057591623
+"C6: RelErr Modularity","SimSeq","compcodeR",4,0.125,0.334390862944162
+"C6: RelErr Modularity","SPsimSeq","compcodeR",4,0.125,0.334390862944162
+"C7: RelErr Degree","compcodeR","seqgendiff",5,0.625,0.803353658536585
+"C7: RelErr Degree","compcodeR","SimBU",5,0.0625,0.200838414634146
+"C7: RelErr Degree","compcodeR","SimSeq",5,0.8125,0.96875
+"C7: RelErr Degree","compcodeR","Splatter",5,0.855132140584706,1
+"C7: RelErr Degree","compcodeR","SPsimSeq",5,0.8125,0.96875
+"C7: RelErr Degree","compcodeR","powsimR",2,0.5,0.68979057591623
+"C7: RelErr Degree","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"C7: RelErr Degree","seqgendiff","SimSeq",5,0.3125,0.609953703703704
+"C7: RelErr Degree","seqgendiff","Splatter",5,0.625,0.803353658536585
+"C7: RelErr Degree","seqgendiff","SPsimSeq",5,0.3125,0.609953703703704
+"C7: RelErr Degree","seqgendiff","powsimR",2,1,1
+"C7: RelErr Degree","SimBU","SimSeq",5,0.125,0.334390862944162
+"C7: RelErr Degree","SimBU","Splatter",5,0.0625,0.200838414634146
+"C7: RelErr Degree","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C7: RelErr Degree","SimBU","powsimR",2,0.5,0.68979057591623
+"C7: RelErr Degree","SimSeq","Splatter",5,0.8125,0.96875
+"C7: RelErr Degree","SimSeq","SPsimSeq",5,0.625,0.803353658536585
+"C7: RelErr Degree","SimSeq","powsimR",2,1,1
+"C7: RelErr Degree","Splatter","SPsimSeq",5,0.625,0.803353658536585
+"C7: RelErr Degree","Splatter","powsimR",2,1,1
+"C7: RelErr Degree","SPsimSeq","powsimR",2,1,1
+"C8: RelErr Clustering","seqgendiff","SimBU",5,0.3125,0.609953703703704
+"C8: RelErr Clustering","seqgendiff","SimSeq",5,0.625,0.803353658536585
+"C8: RelErr Clustering","seqgendiff","SPsimSeq",5,0.625,0.803353658536585
+"C8: RelErr Clustering","seqgendiff","compcodeR",3,0.25,0.542181069958848
+"C8: RelErr Clustering","SimBU","SimSeq",5,0.3125,0.609953703703704
+"C8: RelErr Clustering","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"C8: RelErr Clustering","SimBU","compcodeR",3,0.25,0.542181069958848
+"C8: RelErr Clustering","SimSeq","SPsimSeq",5,0.8125,0.96875
+"C8: RelErr Clustering","SimSeq","compcodeR",3,0.25,0.542181069958848
+"C8: RelErr Clustering","SPsimSeq","compcodeR",3,0.25,0.542181069958848
+"Clustering ARI","compcodeR","seqgendiff",5,0.0625,0.200838414634146
+"Clustering ARI","compcodeR","SimBU",5,0.0625,0.200838414634146
+"Clustering ARI","compcodeR","SimSeq",5,0.0477148802373512,0.200838414634146
+"Clustering ARI","compcodeR","Splatter",5,0.0625,0.200838414634146
+"Clustering ARI","compcodeR","SPsimSeq",5,0.0625,0.200838414634146
+"Clustering ARI","compcodeR","powsimR",2,0.5,0.68979057591623
+"Clustering ARI","seqgendiff","SimBU",5,0.4375,0.68979057591623
+"Clustering ARI","seqgendiff","SimSeq",5,0.8125,0.96875
+"Clustering ARI","seqgendiff","Splatter",5,0.8125,0.96875
+"Clustering ARI","seqgendiff","SPsimSeq",5,0.8125,0.96875
+"Clustering ARI","seqgendiff","powsimR",2,1,1
+"Clustering ARI","SimBU","SimSeq",5,0.4375,0.68979057591623
+"Clustering ARI","SimBU","Splatter",5,0.4375,0.68979057591623
+"Clustering ARI","SimBU","SPsimSeq",5,0.8125,0.96875
+"Clustering ARI","SimBU","powsimR",2,1,1
+"Clustering ARI","SimSeq","Splatter",5,0.8125,0.96875
+"Clustering ARI","SimSeq","SPsimSeq",5,0.3125,0.609953703703704
+"Clustering ARI","SimSeq","powsimR",2,1,1
+"Clustering ARI","Splatter","SPsimSeq",5,0.1875,0.422275641025641
+"Clustering ARI","Splatter","powsimR",2,1,1
+"Clustering ARI","SPsimSeq","powsimR",2,1,1
+"E1: F1","compcodeR","seqgendiff",5,0.1875,0.422275641025641
+"E1: F1","compcodeR","SimBU",5,0.0625,0.200838414634146
+"E1: F1","compcodeR","Splatter",5,0.0625,0.200838414634146
+"E1: F1","compcodeR","SPsimSeq",5,0.3125,0.609953703703704
+"E1: F1","compcodeR","powsimR",2,0.5,0.68979057591623
+"E1: F1","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"E1: F1","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"E1: F1","seqgendiff","SPsimSeq",5,0.1875,0.422275641025641
+"E1: F1","seqgendiff","powsimR",2,0.5,0.68979057591623
+"E1: F1","SimBU","Splatter",5,1,1
+"E1: F1","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"E1: F1","SimBU","powsimR",2,NA,NA
+"E1: F1","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"E1: F1","Splatter","powsimR",2,NA,NA
+"E1: F1","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E1: PR AUC","compcodeR","seqgendiff",5,0.3125,0.609953703703704
+"E1: PR AUC","compcodeR","SimBU",5,0.1875,0.422275641025641
+"E1: PR AUC","compcodeR","Splatter",5,0.1875,0.422275641025641
+"E1: PR AUC","compcodeR","SPsimSeq",5,0.125,0.334390862944162
+"E1: PR AUC","compcodeR","powsimR",2,0.5,0.68979057591623
+"E1: PR AUC","seqgendiff","SimBU",5,0.625,0.803353658536585
+"E1: PR AUC","seqgendiff","Splatter",5,0.625,0.803353658536585
+"E1: PR AUC","seqgendiff","SPsimSeq",5,0.4375,0.68979057591623
+"E1: PR AUC","seqgendiff","powsimR",2,1,1
+"E1: PR AUC","SimBU","Splatter",5,0.8125,0.96875
+"E1: PR AUC","SimBU","SPsimSeq",5,0.1875,0.422275641025641
+"E1: PR AUC","SimBU","powsimR",2,1,1
+"E1: PR AUC","Splatter","SPsimSeq",5,0.3125,0.609953703703704
+"E1: PR AUC","Splatter","powsimR",2,1,1
+"E1: PR AUC","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E1: Precision","compcodeR","seqgendiff",5,0.4375,0.68979057591623
+"E1: Precision","compcodeR","SimBU",5,0.0625,0.200838414634146
+"E1: Precision","compcodeR","Splatter",5,0.0625,0.200838414634146
+"E1: Precision","compcodeR","SPsimSeq",5,0.125,0.334390862944162
+"E1: Precision","compcodeR","powsimR",2,0.5,0.68979057591623
+"E1: Precision","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"E1: Precision","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"E1: Precision","seqgendiff","SPsimSeq",5,0.625,0.803353658536585
+"E1: Precision","seqgendiff","powsimR",2,0.5,0.68979057591623
+"E1: Precision","SimBU","Splatter",5,1,1
+"E1: Precision","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"E1: Precision","SimBU","powsimR",2,NA,NA
+"E1: Precision","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"E1: Precision","Splatter","powsimR",2,NA,NA
+"E1: Precision","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E1: Recall","compcodeR","seqgendiff",5,0.625,0.803353658536585
+"E1: Recall","compcodeR","SimBU",5,0.1875,0.422275641025641
+"E1: Recall","compcodeR","Splatter",5,0.0625,0.200838414634146
+"E1: Recall","compcodeR","SPsimSeq",5,0.8125,0.96875
+"E1: Recall","compcodeR","powsimR",2,0.5,0.68979057591623
+"E1: Recall","seqgendiff","SimBU",5,0.1875,0.422275641025641
+"E1: Recall","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"E1: Recall","seqgendiff","SPsimSeq",5,0.125,0.334390862944162
+"E1: Recall","seqgendiff","powsimR",2,0.5,0.68979057591623
+"E1: Recall","SimBU","Splatter",5,1,1
+"E1: Recall","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"E1: Recall","SimBU","powsimR",2,NA,NA
+"E1: Recall","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"E1: Recall","Splatter","powsimR",2,NA,NA
+"E1: Recall","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E1: ROC AUC","compcodeR","seqgendiff",5,0.625,0.803353658536585
+"E1: ROC AUC","compcodeR","SimBU",5,1,1
+"E1: ROC AUC","compcodeR","Splatter",5,0.3125,0.609953703703704
+"E1: ROC AUC","compcodeR","SPsimSeq",5,0.1875,0.422275641025641
+"E1: ROC AUC","compcodeR","powsimR",2,0.5,0.68979057591623
+"E1: ROC AUC","seqgendiff","SimBU",5,0.625,0.803353658536585
+"E1: ROC AUC","seqgendiff","Splatter",5,0.625,0.803353658536585
+"E1: ROC AUC","seqgendiff","SPsimSeq",5,0.625,0.803353658536585
+"E1: ROC AUC","seqgendiff","powsimR",2,1,1
+"E1: ROC AUC","SimBU","Splatter",5,0.4375,0.68979057591623
+"E1: ROC AUC","SimBU","SPsimSeq",5,1,1
+"E1: ROC AUC","SimBU","powsimR",2,1,1
+"E1: ROC AUC","Splatter","SPsimSeq",5,0.1875,0.422275641025641
+"E1: ROC AUC","Splatter","powsimR",2,1,1
+"E1: ROC AUC","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E2: Jaccard","compcodeR","seqgendiff",5,0.1875,0.422275641025641
+"E2: Jaccard","compcodeR","SimBU",5,0.0625,0.200838414634146
+"E2: Jaccard","compcodeR","Splatter",5,0.0625,0.200838414634146
+"E2: Jaccard","compcodeR","SPsimSeq",5,0.3125,0.609953703703704
+"E2: Jaccard","compcodeR","powsimR",2,0.5,0.68979057591623
+"E2: Jaccard","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"E2: Jaccard","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"E2: Jaccard","seqgendiff","SPsimSeq",5,0.1875,0.422275641025641
+"E2: Jaccard","seqgendiff","powsimR",2,0.5,0.68979057591623
+"E2: Jaccard","SimBU","Splatter",5,1,1
+"E2: Jaccard","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"E2: Jaccard","SimBU","powsimR",2,NA,NA
+"E2: Jaccard","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"E2: Jaccard","Splatter","powsimR",2,NA,NA
+"E2: Jaccard","SPsimSeq","powsimR",2,0.5,0.68979057591623
+"E3: Type I error","compcodeR","seqgendiff",5,0.3125,0.609953703703704
+"E3: Type I error","compcodeR","SimBU",5,0.125,0.334390862944162
+"E3: Type I error","compcodeR","Splatter",5,0.0625,0.200838414634146
+"E3: Type I error","compcodeR","SPsimSeq",5,0.125,0.334390862944162
+"E3: Type I error","compcodeR","powsimR",2,0.5,0.68979057591623
+"E3: Type I error","seqgendiff","SimBU",5,0.0625,0.200838414634146
+"E3: Type I error","seqgendiff","Splatter",5,0.0625,0.200838414634146
+"E3: Type I error","seqgendiff","SPsimSeq",5,0.3125,0.609953703703704
+"E3: Type I error","seqgendiff","powsimR",2,1,1
+"E3: Type I error","SimBU","Splatter",5,0.855132140584706,1
+"E3: Type I error","SimBU","SPsimSeq",5,0.0625,0.200838414634146
+"E3: Type I error","SimBU","powsimR",2,0.5,0.68979057591623
+"E3: Type I error","Splatter","SPsimSeq",5,0.0625,0.200838414634146
+"E3: Type I error","Splatter","powsimR",2,0.5,0.68979057591623
+"E3: Type I error","SPsimSeq","powsimR",2,1,1
