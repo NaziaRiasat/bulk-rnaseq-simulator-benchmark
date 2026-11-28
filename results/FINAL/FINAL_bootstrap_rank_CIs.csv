@@ -1,8 +1,0 @@
-"Simulator","Overall","Median_rank","Lower_rank","Upper_rank"
-"seqgendiff",0.25,1,1,2
-"SimSeq",0.312,2,1,3
-"SPsimSeq",0.476,3,2,3
-"powsimR",0.621,4,4,5
-"compcodeR",0.627,5,4,5
-"Splatter",0.723,6,6,6
-"SimBU",0.79,7,7,7
