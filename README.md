@@ -26,7 +26,7 @@ Five reference datasets were used:
 - LUAD: 100 samples
 
 Count-level analyses use 3000 variance-selected genes.
-Network analyses use the top 1000 variance-selected genes as described in the manuscript.
+Network analyses use the top 500 variance-selected genes as described in the manuscript.
 
 Five evaluation categories are considered:
 
